@@ -26,7 +26,7 @@ TOTAL_WC, TOTAL_SEX, TOTAL_DLG, TOTAL_DESC = 120000, 36230, 48000, 35770
 FLOOR, CEIL, AVERAGE, SLACK = 0.06, 0.40, 0.30, 0.01
 SOBER_MAX_RUN = 2
 POVS = {"cheng-yu", "om", "lian-hua", "styx"}
-MOONS = {"waning", "new", "full", "decaying"}
+MOONS = {"waning", "new", "full", "decaying", "varies", "none"}
 
 class Bad(SystemExit):
     pass
