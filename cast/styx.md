@@ -90,7 +90,7 @@ heavy.
   and did it and then loved him and he finds out in ch36 at the same
   moment as the cross. Loses her there and the loss is the last
   fifth of the book's engine.
-- YI RAN: thirteen years between them and a shared laboratory
+- YI RAN: eleven years between them and a shared laboratory
   upbringing. Does not treat her as a child and she does not treat
   him as dead and that is the whole of what they have.
 - XIAO HE: a colleague and a father, in that order, and the fight

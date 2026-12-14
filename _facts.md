@@ -493,28 +493,29 @@ Arc 3 into the cast. Talks Cheng Yu and Yi Ran off the hedonism in
 Arc 8 by naming her own family. Pairs with Jia Bao by Arc 9.
 
 ### body and face
-172 cm, tallest of the group. Solid, broad-backed, thick through the
-thigh and the calf from hauling wet trays. Skin tan to brown, freckled
-across the nose bridge, patchier on the shoulders, darker at the
-knuckles from soil. Hair dark brown, long, worn in a low knot with
-loose strands stuck to the neck. Face broad, jaw square, mouth wide
-with a chipped left incisor, eyes greenish-brown and slow to blink.
-Speaks with her chin up. Two pitted white scars on the right forearm
-from a rose thorn infection she let go too long. Nails blunt, broken,
-permanently rimmed. A pale band on the left ring finger where a ring
-used to sit.
+172 cm. Tall and solid and broad through the back, the build of
+someone who has carried everything since she was twelve and has paid
+for none of it in fat. Tan to brown, sun-heavy, freckles across the
+nose bridge and both shoulders and the tops of the forearms. Dark
+brown hair pulled into a low knot and the knot has the tag end of
+something red-brown through it. Broad square jaw, freckled lids,
+green-brown eyes that come with a slow blink that is not inattention.
+Chipped left incisor. Blunt rimmed nails, cut short, pencil callus on
+the middle finger.
 
 ### nude anchor
-Thick, heavy breasts, low-set, wide dark areolae, nipples broad and
-deep, already crinkled in cold — they look sucked. Soft fold under
-each. Belly thick with a slack crease above the pubic line. Pubic
-hair untrimmed, coarse, black, spilling to the thigh crease. Labia
-heavy, outer lips thick and closed, inner lips small; her slick is
-thick and slow and smells strong and green, like cut stems. Clit
-small and hooded. Vagina wide and hot and she takes a cock slowly to
-the base and then stops, deliberately, to make a point. Dimpled
-buttocks. A large faint stretch-mark fan across the low belly from a
-growth spurt at 15. 
+Thick heavy breasts that sit low on the ribs and swing when she
+turns. Nipples deep red-brown, crinkled, and they look sucked even
+when they have not been, areolae large and rough. Slack belly with
+the crease worn into it and a faint fan of stretch marks low on the
+left. Pubic hair coarse and untrimmed and grown down to the thigh
+crease. Outer lips heavy and closed, inner small, clit small and
+hooded. Cunt wide and hot and she takes to the base and then stops,
+deliberately, and holds there and the holding is the thing she does
+best. Slick thick and slow and green-white and a lot of it once it
+starts. Buttocks dimpled and broad, thighs very thick, ankles thick,
+narrow feet. She stands with her feet further apart than anyone else
+in the book, habit from carrying.
 
 ## PATCH §9 — LIAN HUA, physical business (append to nude anchor)
 A brass one-yuan coin, edge-worn, kept in the right hip pocket. Turns
@@ -1580,6 +1581,9 @@ Cheng Zhu     | 程祖     | —                                        | ch38
 Cheng Han     | 程翰     | —                                        | ch38
 Bai He        | 白荷     | —                                        | ch24
 Lian Wu       | 莲梧     | —                                        | ch24
+Qiu Lan       | 邱兰     | —                                        | ch38
+Qiu Lan       | 邱兰     | —                                        | ch38
+Qiu Lan       | 邱兰     | —                                        | ch38
 Qiu Lan       | 邱兰     | —                                        | ch38
 
 ## PATCH §17b — MINOR NAMES (needed; complete)

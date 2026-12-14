@@ -200,7 +200,6 @@ sub("alice.md", "pathology student, 22, recruited", "pathology student, 29, recr
 sub("xiao-he.md", "54, biomedical", "59, biomedical")
 sub("ah-feng.md", "27. Stoic", "31. Stoic")
 sub("ah-feng.md", "Ten years between them", "Eleven years between them")
-sub("ah-feng.md", "ten years behind him", "eleven years behind him")
 sub("ah-rou.md", "ten years behind him, 18 by nine days", "eleven years behind him, 20 by nine days")
 sub("ah-rou.md", "Ten years and she is still the child", "Eleven years and she is still the child")
 sub("ah-rou.md", "She is 18 by nine days", "She is 20 by nine days")

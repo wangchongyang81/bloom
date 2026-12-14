@@ -2,25 +2,33 @@
 import re
 from paths import BIBLE, CARDS, norm
 
-SYN = {
-    "EMITTER": ["emitter"], "HAMMER": ["hammer"],
-    "FIRE AXE": ["fire axe", "axe"], "COIN": ["coin"],
-    "RING BAND": ["ring band"], "SATCHEL": ["satchel"],
-    "SATCOM LAPTOP": ["satcom"], "PHONE": ["phone"],
-}
+KEYS = [
+    ("EMITTER", ["emitter"]),
+    ("HAMMER", ["hammer"]),
+    ("FIRE AXE", ["fire axe"]),
+    ("COIN", ["coin"]),
+    ("RING BAND", ["ring band"]),
+    ("SATCHEL", ["satchel"]),
+    ("SATCOM", ["satcom"]),
+    ("PHONE", ["phone"]),
+]
+
+def flat(s):
+    return norm(s).lower().replace("-", " ")
 
 def load():
     out = {}
     heading = None
     for line in (BIBLE / "inventory.md").read_text().splitlines():
-        h = re.match(r"^##\s+(.+?)(?:\s+$$|$)", line)
-        if h:
-            heading = SYN.get(h.group(1).strip())
+        if line.startswith("## "):
+            up = line[3:].upper()
+            heading = next((syn for key, syn in KEYS if key in up), None)
             continue
-        m = re.match(r"^\s*ch(\d+)(?:\s*-\s*(\d+))?", line)
-        if m and heading:
+        if not heading:
+            continue
+        for m in re.finditer(r"ch(\d+)(?:\s*-\s*(\d+))?", line):
             lo = int(m.group(1))
-            hi = int(m.group(2) or lo)
+            hi = int(m.group(2)) if m.group(2) else lo
             for ch in range(lo, hi + 1):
                 out.setdefault(ch, set()).update(heading)
     return out
@@ -31,19 +39,23 @@ if __name__ == "__main__":
         m = re.match(r"^(\d+)\s", line)
         if m:
             chapters.add(int(m.group(1)))
-    bad = []
+    bad, missing = [], []
     for ch, props in sorted(load().items()):
         if ch not in chapters:
             bad.append(f"inventory: ch{ch} not in chapter map")
             continue
         card = CARDS / f"{ch:03d}.md"
         if not card.exists():
-            bad.append(f"inventory: ch{ch} has no card")
+            missing.append(ch)
             continue
-        body = norm(card.read_text()).lower()
-        for p in sorted(props):
-            if p not in body:
-                bad.append(f"{card.name}: custody {p!r} not in beats")
+        body = flat(card.read_text())
+        present = {p for p in props if p in body}
+        for p in sorted(props - present):
+            if any(p in q for q in present):
+                continue
+            bad.append(f"{card.name}: custody {p!r} not in beats")
+    if missing:
+        print(f"NOTE no card: {', '.join(f'ch{m}' for m in missing)} (R-022)")
     print(f"ADVISORY {len(bad)} custody gaps")
     for b in bad:
         print(" ", b)

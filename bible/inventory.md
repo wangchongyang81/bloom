@@ -16,15 +16,14 @@ zone wherever it points. `eceptor`.
 Custodian: ALICE. From acquisition to destruction and no one else,
 with two exceptions, both forced, both on the page.
 
-    ch14  acquired    Level 17 bench, taken by Alice, must be seen to
+    ch15  acquired    Level 17 bench, taken by Alice, must be seen to
                       leave the lab in her hand
-    ch14-21 carried   Alice, on the hip, under the jacket
-    ch17  used        Caesar, abdomen, max detent; he goes down
-    ch21  carried     Alice
+    ch15-21 carried   Alice, on the hip, under the jacket
+    ch21  used        Caesar, abdomen, max detent; he goes down
     ch22  dropped     knocked from her hand, skids under a crate
     ch22  recovered   Alice, before the lift off the deck
     ch23-27 carried   Alice
-    ch27  used        Ah Feng, abdomen, full; the ring of six
+    ch27-28 used      Ah Feng, abdomen, full; the ring of six
     ch35  carried     Alice
     ch35  hesitation  drawn, not fired, one page
     ch36  dropped     knocked loose at Xiao He's cross

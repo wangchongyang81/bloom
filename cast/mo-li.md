@@ -29,13 +29,15 @@ vaccination record and they believe her.
 Thick heavy breasts that sit low on the ribs and swing when she
 turns. Nipples deep red-brown, crinkled, and they look sucked even
 when they have not been, areolae large and rough. Slack belly with
-the crease worn into it and a faint fan of stretch marks low on
-the left. Pubic hair coarse and untrimmed and grown down to the
-thigh crease. Outer lips heavy and closed, inner small, clit small
-and hooded. Cunt wide and hot and she takes to the base and then
-stops, deliberately, and holds there and the holding is the thing
-she does best. Slick thick and slow and green-white and a lot of
-it once it starts.
+the crease worn into it and a faint fan of stretch marks low on the
+left. Pubic hair coarse and untrimmed and grown down to the thigh
+crease. Outer lips heavy and closed, inner small, clit small and
+hooded. Cunt wide and hot and she takes to the base and then stops,
+deliberately, and holds there and the holding is the thing she does
+best. Slick thick and slow and green-white and a lot of it once it
+starts. Buttocks dimpled and broad, thighs very
+thick, ankles thick, narrow feet. She stands with her feet further
+apart than anyone else in the book, habit from carrying.
 
 Buttocks dimpled and broad, thighs very thick, ankles thick, narrow
 feet. She stands with her feet further apart than anyone else in
@@ -90,7 +92,7 @@ what makes the crack frightening.
 
 ## relationship stubs
 - GUO TING: the real one, and not discreet. Sat in his lap in the
-  open in ch8 with eleven people pretending to work. Ten years
+  open in ch8 with eleven people pretending to work. Two years
   older, tired, kind, and she had never done it in a room before
   and did it for him. Says his name into Zhong Pei's face in ch10.
 - LIAN HUA: the old lover, before the outbreak, before the group.

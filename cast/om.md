@@ -22,7 +22,7 @@ hands like worked leather. Black hair, still black, worn long and
 straight to the shoulder blades and never cut. Long narrow skull.
 The eyes are the tell and the only thing about him that has never
 changed across the whole of recorded history: AMBER, both of them,
-flat and pale as a struck flint, faintly luminous, with no white worth the name and
+flat and pale as a struck flint, faintly luminous, faintly luminous, faintly luminous, faintly luminous, with no white worth the name and
 no ring to the iris. They have been the same amber since the first
 tent and every reference to him across five thousand years begins
 with them.
@@ -103,8 +103,7 @@ the hand up, it is the only quickness in him.
   not take it kindly.
 - XIAO HE: a Guardian, and a good one, and not in the room. Xiao He
   never speaks to him his whole life.
-- CHENG ZHU: the master's pupils and a schoolboy he abandoned in
-  Yunnan and the only human he ever came back to look at once.
+- CHENG ZHU: the disciple, and the founder of the Cheng clan. A schoolboy he abandoned in Yunnan, and the only human he ever came back to look at once.
 - CEREBUS, BAELOR: the lineage after him and nobody's father.
 - THE SPECIES: not a title. He does the counting.
 

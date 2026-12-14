@@ -91,3 +91,21 @@ Closes H1. Added to the forbidden string list.
 I7, I6, I5, A7, D5, D6, D3, D4, D2, D1, A1, C11-C16, I2, I3, R-019, R-025.
 props.py and verify_state.py written. manifest.sha256 generated.
 EOF
+
+## R-026 — A — Guo Ting's age gap
+Closes I22. Guo Ting is 24 and Mo Li is 22. "Ten years older" becomes "Two years older".
+
+## R-027 — A — STYX and Yi Ran's age gap
+Closes I23. STYX is 29 and Yi Ran is 18. "thirteen years between them" becomes "eleven years between them".
+
+## R-028 — A — emitter acquisition moves to ch15
+Closes I24. The Level 17 bench is on the descent, not the ground corridor. Acquisition moves ch14 to ch15; the ch15 security-room beat carries it and Alice is seen to take it and hold it before the dogs clear the door.
+
+## R-029 — A — Caesar emitter use is ch21, not ch17
+Closes I25. Caesar is Arc 12 (ch20-21). The inventory put the use at ch17, which is Arc 10 and has no Caesar. Moves to ch21; the ch21 sweep beat carries it.
+
+## R-030 — A — Caesar kill staged in ch21
+Closes I26. Beats 10-11 stage the release, the emitter at full and the head dashed with the butt; the exit hook moves to Ah Rou at the interlocks.
+
+## R-031 — A — cards 002-004 built from beats
+Closes I27 and R-022. All three written to card format with props from the beats and phone custody carried ch1-4.
