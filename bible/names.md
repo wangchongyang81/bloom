@@ -16,7 +16,7 @@ Yi Ran        | 肖依然   | Ran (Cheng Yu, only when calm)                    
 Jia Bao       | 文嘉宝   | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/ch max)          | ch2
 Lian Hua      | 莲华     | —                                                        | ch5
 Mo Li         | 茉莉     | —                                                        | ch5
-Alice         | 林爱丽丝 | — (host ID, ch15 once)                                   | ch8
+Alice         | 林爱丽丝 | — (host ID, ch15 once)                                   | ch15
 Xiao He       | 肖和     | —                                                        | ch30
 Xiao Yi Xing  | 肖亦星   | Xing (Yi Ran, ch36 only, once)                           | ch14 (name) / ch15 (speaker)
 Ah Feng       | 阿峰     | ge (Ah Rou only)                                         | ch17
@@ -25,7 +25,7 @@ Caesar        | 凯撒     | —                                                
 Baelor        | 贝勒     | — (once, ch21)                                           | ch21
 Cerebus       | 刻耳柏   | —                                                        | ch16 (first) / ch20 (body)
 STYX          | 斯堤克斯 | — (a filename until ch15)                                | ch14
-OM            | 奥姆     | "the organisation" in dialogue only                      | ch9 (as org) / ch40 (named)
+OM            | 奥姆     | "the organisation" in dialogue only                      | ch15 (as org) / ch40 (named)
 Xu Fu         | 徐福     | —                                                        | ch29
 Cheng Zhu     | 程祖     | —                                                        | ch38
 Cheng Han     | 程翰     | —                                                        | ch38
@@ -39,7 +39,7 @@ Wei Dong  | 魏东 | ch3   (Arc 2 mutineer)
 Du Lan    | 杜兰 | ch2   (water count)
 Kang Rui  | 康睿 | ch2   (the one who can drive)
 Shen Bo   | 沈博 | ch6   (stage 4 liver cancer)
-Tan Wei   | 谭伟 | ch6   (SL scout runner)
+Tan Wei   | 谭伟 | ch7   (SL scout runner)
 Zhong Pei | 钟培 | ch8   (SL vice-president, Arc 6 mastermind)
 Guo Ting  | 郭霆 | ch8   (SL president, Mo Li's lover)
 Beatrice  | 比阿特丽斯 | ch16

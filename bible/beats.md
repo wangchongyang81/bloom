@@ -1,7 +1,7 @@
 cat > bible/beats.md <<'EOF'
 # Beats — ch1 to ch5
 
-Three to five lines a chapter. The card is written from this and the
+Three to six lines a chapter. The card is written from this and the
 card is what the drafter sees. A beat that is not here does not
 happen.
 

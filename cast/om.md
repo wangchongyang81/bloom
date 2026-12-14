@@ -36,8 +36,7 @@ The palms are flat and unscarred and have never done work.
 ### nude anchor
 Thin to the bone. Ribs in a cage, the sternum a hard ridge, the
 belly concave with the old muscle still on it under the skin.
-Nipples flat and brown and drawn. Pubic hair black and grown long
-and untrimmed. The cock is thin and brown and uncircumcised and
+Nipples flat and brown and drawn. white and thinned to a scatter, the groin drawn up. The cock is thin and brown and uncircumcised and
 hangs against the thigh and it is the last part of the body that
 still works and the only part that seems recent. Hips narrow,
 thighs thin, knees enormous in the thin leg, feet long and flat.
@@ -82,14 +81,14 @@ the hand up, it is the only quickness in him.
    Asked once per major refusal and then never again in the chapter.
 
 ## six forbidden tics
-1. Never says a number without letting the other person say one
-   first.
-2. Never hurries a yes. Will wait a page.
-3. Never says the word "virus". It is the Bloom, always.
-4. Never explains M. M explains M.
-5. Never boasts. The dates do it for him.
-6. Never says the word "daughter" or "son". Says "the offspring"
-   and is corrected and does not learn.
+1. Never asks. States, or invites.
+2. Never an interruption, including when being argued with.
+3. Never a contraction. Not one, in the whole of the book.
+4. Never names the Survivors by given name. Names Cheng Yu's clan
+   and the pod, and that is all.
+5. Never says "please" or "sorry". "We thank you" instead.
+6. Never two voices at once; the mouth and the hand are the one
+   voice's grammar.
 
 ## relationship stubs
 - M: the whole of him and the whole of the argument. They do not
@@ -109,12 +108,9 @@ the hand up, it is the only quickness in him.
 
 ## consent register
 Total and unembarrassed. Arrives at any body within reach and
-arrives gently and the gentleness is the odd part — five thousand
-years of arranging kinships and a hand on a hip and a mouth at a
-neck instead of a directive. Across the ch29 sequence there is no
-consent frame at all; he is the one who does it and does it to a
-rank of men who have already said yes by standing.
-
+arrives gently and the gentleness is the odd part. Across the ch29
+sequence there is no consent frame at all; he is the one who does it
+and does it to a rank of men who have already said yes by standing.
 Genesis at ch40 is the only consent he asks for and he asks it
 properly and waits for it.
 

@@ -24,7 +24,7 @@ flat with no variance — 1,200 every chapter, no chapter below.
 ## Ratchet
 
 Sex must be >= the previous chapter, unless the pair is a declared
-break. Declared breaks, four, one per boundary, none reused:
+break. Declared breaks, eight, one per boundary, none reused:
 
     pair     boundary    figure          direction
     10-11    Arc10/11    930 → 900       down
@@ -37,7 +37,7 @@ break. Declared breaks, four, one per boundary, none reused:
     39-40    Arc26/27    900 → 270       down
 
 Every other pair is up or flat. Flat pairs are legal without
-declaration; the four above are the only decreases in the book.
+declaration; the eight above are the only decreases in the book.
 
 ## Envelope (the two numbers that define it)
 
@@ -108,15 +108,15 @@ ending.
    assert pair_count(breaks) == 8
     assert set(breaks) == {10-11, 12-13, 16-17, 20-21, 26-27, 33-34, 34-35, 39-40}
     for i in 1..39:
-        assert sex(i) >= sex(i+1) or pair(i, i+1) in breaks
+        assert sex(i+1) >= sex(i) or pair(i, i+1) in breaks
     assert all(len(run) <= 2 for run in sober_runs)
     assert max(sex) == 1190 and argmax == 12
     assert min(sex) == 270 and argmin == 40
 
 ## Notes
 - The map's break table listed flat pairs at Arc10/11, Arc16/17,
-  Arc22/23 and Arc23/24 and called it eight rows. There are four
-  real decreases and they are the four above.
+  Arc22/23 and Arc23/24 and called it eight rows. There are eight
+  real decreases and they are the eight above.
 - `36-37` is a genuine rise (840 → 870) and needs no declaration.
 - If a draft chapter lands on exactly 40.00% it fails the ceiling.
   Ch12's 1,190 is the hard stop.

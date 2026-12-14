@@ -1,5 +1,5 @@
 cat > bible/arcs.md <<'EOF'
-# Arcs — 1 to 3
+# Arcs — 1 to 3 (complete; 4+ pending)
 
 One paragraph each. The map owns the figures; this owns the shape.
 Do not write past the paragraph.
@@ -36,7 +36,7 @@ service lane alone and sees Yi Ran through the library glass and
 cannot get to her until the next morning. The library is the
 swingers, and Mo Li and Lian Hua run it, and Du Lan is outclassed
 inside ten minutes and quietly stops counting. Su Min got here at
-dawn and is already dead. Cheng Yu finds Yi Ran and is eight chapters
+dawn and is already dead. Cheng Yu finds Yi Ran and is nine chapters
 catching up to what the finding meant. Shen Bo, stage four, dies in
 his sleep and sits up twenty minutes later, and Cheng Yu kills him
 with the janitor's hammer and three blows, the third in the skull. The

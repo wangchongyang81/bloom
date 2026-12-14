@@ -32,12 +32,10 @@ hard line above it and no waist. Public hair black and coarse and
 untidy, never trimmed. Cock thick and shorter than he thinks and
 conspicuous because he has never learned to hide it. Knees grey,
 shins barked, the left calf with a scar from a bicycle chain at
-fourteen.
-
-The boyish face does a lot of work and he knows it and over-uses
+fourteen. The boyish face does a lot of work and he knows it and over-uses
 it. Grins at doorways. The grin is not a shield, he is not covering
 anything — he is simply a friendly man and the book should not
-punish him for it.
+punish him for it. Circumcised at 12: the glans permanently exposed and over-sensitive, and he is vain about the neatness of the scar. A small joke tattoo on the left hip, a bad line drawing he regrets, that Lian Hua has to look at.
 
 ## smell
 Sun on hot skin and cheap deodorant, a lime body spray applied far
@@ -48,7 +46,7 @@ outside it and smells of whatever room he has just left.
 
 ## sounds
 Loud, and fills the silence without permission. Talks through
-other people and then apologises. Laugh is a bark, short, badly
+other people and then apologises. Says "come on, come on, come on" when coaxing, and it works more than it should. Laugh is a bark, short, badly
 timed, and once in a serious room he will start it and take it down
 himself. Cries openly and does not do anything with his face to
 stop it.

@@ -12,12 +12,11 @@ lets them through when he cannot get it.
 Dies at ch28 under the hammer, one blow, and the head goes.
 
 ## bio-data
-Tall and thin and wire-hard, 186, built for reach rather than
+Tall and thin and wire-hard, 183, built for reach rather than
 weight. The port's sun keeps him brown to the wrist and the neck and
 he is pale at the chest and the shins. Black hair cropped at the
 sides with a little left on top and worn pushed back. Long narrow
-skull, high temples, a jaw he keeps still, and a hooked nose broken
-once and set slightly off. Dark brown eyes and the whites of them
+skull, high temples, a jaw he keeps still, and a nose broken twice and set badly the second time. Eyes black, deep-set and the whites of them
 getting a little worse every arc from no sleep. A thin white scar
 across the right eyebrow and a longer one along the jaw on the left,
 and a tooth that shows at the front and is chipped in a way he does
@@ -25,7 +24,7 @@ not hide.
 
 Marks: the port labourer's roughness — the jaw scar, the brow scar,
 a rope burn across both palms healed into pale bands, three knuckles
-in the right hand that do not bend all the way.
+in the right hand that do not bend all the way, a pale rope scar around the left wrist, a burn splash over the right forearm, a claw mark of four lines down the left ribs from a dog.
 
 ## body and face
 
@@ -70,22 +69,20 @@ the other. Never leans. Turns his head and not his shoulders.
 Watches a person's hands and not the face and does it in a way that
 lets them know.
 
-## verbal tells (max three, used sparingly)
-1. The single word — "gate", "two hours", "again" — flat and whole
-   and the end of the subject. Three per chapter.
-2. "Take care of her." To Cheng Yu, twice, and both times it sounds
-   like a condition of passage rather than a request.
-3. The count without a number — "one more", and there is always
-   one more.
+### verbal tells (max three, used sparingly)
+1. A number of hours: "two hours", "by six", and then it is done
+   exactly then.
+2. Says "my sister" and never Ah Rou's name in front of strangers.
+3. Names a door or a gate before he names a person: "gate first."
 
-## six forbidden tics
-1. Never says his sister's name in a room where she can hear it.
-2. Never explains a decision. Makes it and turns away.
+### six forbidden tics
+1. Never explains a decision or an order. Makes it and turns away.
+2. Never asks a question he can answer by looking.
 3. Never sits with his back to a door.
 4. Never laughs with a face that belongs to him.
-5. Never asks a question he does not already know the answer to.
-6. Never shakes hands. Puts his own out and leaves it there and the
-   other person works out what to do with it.
+5. Never says Ah Rou's name unless she is present or he is
+   correcting somebody else's.
+6. Never raises his voice, including at the end.
 
 ## relationship stubs
 - AH ROU: the whole of him. Eleven years between them and she is the

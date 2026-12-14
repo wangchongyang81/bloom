@@ -241,8 +241,7 @@ skin, not of effort. Grey at the temples — a running joke at 18.
 Narrow shoulders, faint ribs, soft low belly. Sparse chest hair
 around the nipples only. Nipples small, dark brown, standing already
 in cold and over-sensitive — Arc 17 is played on this. Dark untrimmed
-pubic hair, high. Cock uncircumcised, moderate, thicker than long,
-head held half-covered. When he is aroused the shaft flushes dark at
+pubic hair, high. Cock uncircumcised, thin and long and pale, a crooked lean to the left, the foreskin still tight enough to be a nuisance. When he is aroused the shaft flushes dark at
 the base and the glans beads; he is a wet leaker, always. He is
 embarrassed by how quickly he leaks and tries to hide it with a hand.
 Thighs thin. No scars below the neck except the knee.
@@ -275,7 +274,8 @@ loud.
 3. Never a tech metaphor twice inside 300 words.
 4. Never swears except "fuck" as a lone word.
 5. Never sits with his back to a door after Arc 3.
-6. Never says he is fine. He says what he is doing instead.
+6. Never says "I'm fine". Says "It's fine", which is a different
+   claim and gets less plausible every arc.
 
 ### relationship stubs
 - YI RAN: childhood crush, unspoken, platonic on her side until
@@ -493,29 +493,10 @@ Arc 3 into the cast. Talks Cheng Yu and Yi Ran off the hedonism in
 Arc 8 by naming her own family. Pairs with Jia Bao by Arc 9.
 
 ### body and face
-172 cm. Tall and solid and broad through the back, the build of
-someone who has carried everything since she was twelve and has paid
-for none of it in fat. Tan to brown, sun-heavy, freckles across the
-nose bridge and both shoulders and the tops of the forearms. Dark
-brown hair pulled into a low knot and the knot has the tag end of
-something red-brown through it. Broad square jaw, freckled lids,
-green-brown eyes that come with a slow blink that is not inattention.
-Chipped left incisor. Blunt rimmed nails, cut short, pencil callus on
-the middle finger.
+163. Round and compact, dense through the hips and the upper arms, no waist to speak of and no wanting one. Warm olive, glossy on the shoulders and the backs of the hands. Black hair blunt at the jaw and behind the ears. Round face, full cheeks, small wide mouth with a cupid's bow. Black upturned eyes. Dimple in the RIGHT cheek only, and it only shows when she means it. Mole under the LEFT eye, small. Wire glasses. Knees grey to the shin. Two piercings in the left earlobe and the third hole empty. Marks: coin-of-pale burn at the NAPE. Bitten thumbnail on the right hand.
 
 ### nude anchor
-Thick heavy breasts that sit low on the ribs and swing when she
-turns. Nipples deep red-brown, crinkled, and they look sucked even
-when they have not been, areolae large and rough. Slack belly with
-the crease worn into it and a faint fan of stretch marks low on the
-left. Pubic hair coarse and untrimmed and grown down to the thigh
-crease. Outer lips heavy and closed, inner small, clit small and
-hooded. Cunt wide and hot and she takes to the base and then stops,
-deliberately, and holds there and the holding is the thing she does
-best. Slick thick and slow and green-white and a lot of it once it
-starts. Buttocks dimpled and broad, thighs very thick, ankles thick,
-narrow feet. She stands with her feet further apart than anyone else
-in the book, habit from carrying.
+heavy, low, full breasts that sit on the ribs and swing late on the turn. Areolae wide and pebbled and darker than the breast, nipples thick and quick. Soft belly with a crease where the waist should be. Pubic hair black, dense, cut short and ragged with scissors. Outer labia padded and full and the inner lips hidden inside them. Clit small and buried. Buttocks heavy and wide. Slick sparse and clear and late, and then generous. Wettest of the four and slowest to start.
 
 ## PATCH §9 — LIAN HUA, physical business (append to nude anchor)
 A brass one-yuan coin, edge-worn, kept in the right hip pocket. Turns
@@ -534,13 +515,7 @@ green turns sharp and sweet at the crease of the thigh and the
 underside of the jaw, an hour before she wants anything.
 
 ### sounds
-Deep for a woman, unhurried, ends sentences going down. Laugh is a
-long three-note descending thing she does with her whole chest.
-Hums under breath while she works a room. Sings badly and loudly to
-provoke. In arousal she goes quiet first, then talks — filth, plainly,
-in the same voice she uses for instructions, and the contrast is the
-whole effect. In the last seconds she goes wordless and the breath
-comes out ragged and high, unlike her speaking voice.
+loud early, and the register is conversation — she talks her way through and prices things. Laugh is a full one from low in the throat. Not shy about the wet sounds and will remark on them. When it gets ahead of her the sentence breaks at the comma and comes back as the noun, repeated, and she comes out of it laughing.
 
 ### posture default
 Fills a doorway. Feet planted wide, arms crossed under the breasts so
@@ -622,31 +597,10 @@ of it. Her death is the group's first proper grief and Lian Hua's is
 public.
 
 ### body and face
-163 cm. Round and compact, dense through the hips and the upper arms, no
-waist to speak of and no wanting one. Warm olive, glossy on the shoulders
-and the backs of the hands. Black hair blunt at the jaw and behind the
-ears. Round face, full cheeks, small wide mouth with a cupid's bow that
-makes the whole face read as amused even when it is not. Black upturned
-eyes. Dimple in the RIGHT cheek only, and it only shows when she means it.
-Mole under the LEFT eye, small. Wire glasses, the same middle-finger push
-as Yi Ran and inherited from the same department, and she is the older and
-wears them better. Knees grey to the shin. Two piercings in the left
-earlobe and the third hole empty. Marks: coin-of-pale burn at the NAPE,
-from a pan at eight. Bitten thumbnail on the right hand, always the same
-one, and she keeps it bitten.
+172. Tall and solid and broad through the back, the build of someone who has carried everything since she was twelve. Tan to brown, sun-heavy, freckles across the nose bridge and both shoulders and the tops of the forearms. Dark brown hair pulled into a low knot with the tag end of something red-brown through it. Broad square jaw, freckled lids, green-brown eyes with a slow blink. Chipped left incisor. Blunt rimmed nails, pencil callus on the middle finger. Marks: two pitted rose-thorn scars on the right forearm, in a line.
 
 ### nude anchor
-Heavy, low, full breasts that sit on the ribs and swing late on the
-turn. Areolae wide and pebbled and darker than the breast, nipples thick
-and quick. Soft belly with a crease where the waist should be and it is
-the part of her she handles most — a flat palm there when she is
-thinking. Pubic hair black, dense, cut short and ragged with scissors.
-Outer labia padded and full and the inner lips hidden inside them. Clit
-small and buried and she needs a flat hand over the whole mound before
-anything pointed will do. Buttocks heavy and wide and she moves from
-them. Slick sparse and clear and it comes late, and then all at once and
-generously, and she is the wettest of the four and the slowest to
-start.
+thick heavy breasts that sit low on the ribs and swing when she turns. Nipples deep red-brown, crinkled, areolae large and rough. Slack belly with the crease worn into it and a faint fan of stretch marks low on the left. Pubic hair coarse and untrimmed and grown down to the thigh crease. Outer lips heavy and closed, inner small, clit small and hooded. Cunt wide and hot and she takes to the base and holds there. Slick thick and slow and green-white. Buttocks dimpled and broad, thighs very thick, ankles thick, narrow feet. Stands with her feet further apart than anyone else.
 
 ### smell
 Warehouse dust, cardboard, diesel from the loading yards, and a
@@ -655,11 +609,7 @@ nothing much until it floods, and then it smells faintly of the
 shampoo. She notices other people's smell first and says so out loud.
 
 ### sounds
-Bright, fast, cracks when she is angry. Laugh is a whoop with a
-hand over the mouth afterwards. Talks with her mouth full and
-apologises for it. Sings badly on purpose to make Jia Bao join in.
-In arousal she gets loud early and keeps talking — mostly other
-people's names, which she is teased about.
+low, deliberate, level, and short. Talks in sentences that already have the figure in them. Reads the number off the sheet without looking up. Laugh is a single low note. When it cracks: fast, bright, loud, three words running together. In sex the register is paced and holding and she says what the hold is for; at the crest the sentence loses its tail and comes back to the same noun and the last of it is a surprised, low, broken laugh.
 
 ### posture default
 Hands on hips, weight on one leg, chin up. Sits forward on the edge
@@ -702,6 +652,11 @@ still.
   loudly and badly and is not the same afterwards.
 - Her rise is the book's proof that Spore kills the living too, and
   the group learns it in the worst possible way.
+
+### CONSENT REGISTER (locked)
+Offers the yes for him and then says what the hold is for. Under
+Bloom she loses the pacing first and knows it and the loss is the
+injury, not the appetite.  
 
 ### ORB STATE
 Grey only. She is dead before the group learns to look.
@@ -1048,10 +1003,9 @@ clasp.
 6. Never says "home".
 
 ### CORRECTIONS LOG
-- Glasses and knees grey to the shin sit with Yi Ran in this canon,
-  and Xiao He carries the same pair so the inheritance reads. Lian
-  Hua's signature marks are the chipped incisor and the freckles.
-  Do not move these.
+- Glasses are Yi Ran's and Lian Hua's by inheritance. Knees grey to
+  the shin are Lian Hua's. Lian Hua's signature marks are the chipped
+  incisor, the freckles and the ring band. Do not move these.
 
   ### relationship stubs
 - YI RAN: the daughter, then the Eve candidate, and the order of
@@ -1200,10 +1154,9 @@ he throws the head back and it is the only big movement he makes.
 Profile carries Lian Hua at 18-20. Clamp her to 20 if a scene needs
 her at the University with an underclassman feel; otherwise 21
 stands. Her three distinguishing marks are the chipped incisor, the
-freckles, and the ring band — the mole under the left eye and the
-grey shins belong to Yi Ran and stay with her. Both women wear
-glasses-adjacent correction only in Yi Ran's case; Lian Hua does
-not.
+freckles, and the ring band. The mole under the left eye is hers.
+The grey shins are hers. Glasses are Yi Ran's and Lian Hua's by
+inheritance and both wear them.
 
 ### relationship stubs
 - AH ROU: the sister, raised her, the only soft thing he has. Killed
@@ -1582,20 +1535,19 @@ Cheng Han     | 程翰     | —                                        | ch38
 Bai He        | 白荷     | —                                        | ch24
 Lian Wu       | 莲梧     | —                                        | ch24
 Qiu Lan       | 邱兰     | —                                        | ch38
-Qiu Lan       | 邱兰     | —                                        | ch38
-Qiu Lan       | 邱兰     | —                                        | ch38
-Qiu Lan       | 邱兰     | —                                        | ch38
 
 ## PATCH §17b — MINOR NAMES (needed; complete)
 Su Min    | 苏敏   | third year, the Arc 1 saboteur
 Wei Dong  | 魏东   | second year, Su Min's friend, Arc 2 mutineer
 Du Lan    | 杜兰   | first year, keeps the water count
 Kang Rui  | 康睿   | fourth year, the one who can drive
-All eight are named survivors of the lecture theatre. Su Min is
-written out at the end of Arc 2. Wei Dong, Du Lan and Kang Rui are
-written out at the end of Arc 3 when the swingers absorb the group.
-No minor survives past Ch 4. Beatrice and Calico are adjuncts, not
-minors, and go down in ch16.
+All eight are named. Su Min, Wei Dong, Du Lan and Kang Rui come out
+of the lecture theatre; Shen Bo is swinging-group; Tan Wei, Zhong Pei
+and Guo Ting are Student Leadership. Su Min is written out at the
+end of Arc 2. Wei Dong, Du Lan and Kang Rui go with the swingers at
+the end of Arc 3 and are dead by ch22. Shen Bo is out at ch6, Tan
+Wei at ch7, Guo Ting at ch9, Zhong Pei at ch10. Beatrice and Calico
+are adjuncts, not minors, and go down in ch16.
 
 ## PATCH §17c — CHAPTER MAP (locked, authoritative)
 1-2 Arc1 | 3 Arc2 | 4-6 Arc3 | 7 Arc4 | 8 Arc5 | 9-10 Arc6 |
@@ -1605,7 +1557,7 @@ minors, and go down in ch16.
 34 Arc23 | 35-36 Arc24 | 37 Arc25 | 38-39 Arc26 | 40 Arc27
 Corrections to §17 first-use column, which was wrong:
 STYX ch14 (as file name) / ch15 (as speaker). OM "the organisation"
-ch15 / named ch40. Cerebus ch16 first, body ch20. Alice ch16.
+ch15 / named ch40. Cerebus ch16 first, body ch20. Alice ch15.
 Tan Wei ch7. Xiao He ch30. Xiao Yi Xing ch14. Ah Feng and Ah Rou
 ch17. Caesar and Baelor ch21. Cheng Zhu and Cheng Han ch38.
 Bai He and Lian Wu ch24. Qiu Lan ch38. Big Brain ch19-22.

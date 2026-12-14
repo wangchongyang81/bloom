@@ -12,10 +12,10 @@ Word count is 3,000 flat throughout. `sex` and `desc` are words;
 `dlg` is 1,200 flat. Ratios are carried by `bible/ledger.md`.
 
 ## POV
-Cheng Yu holds every chapter except five:
+Cheng Yu holds every chapter except four:
 - ch29 — OM (Arc 18, the flashback sequence)
 - ch31 — Lian Hua (Arc 20, Cheng Yu is sealed in a chamber)
-- ch32 — Cheng Yu, dream-state, and the only chapter with no orbs
+- ch32 — Cheng Yu, dream-state, and Ch32 and ch34 are the only chapters with no orbs.
 - ch33 — Lian Hua (Arc 22)
 - ch34 — STYX (Arc 23, the network layer)
 
@@ -36,7 +36,7 @@ ch  arc  pov        day   clock  moon      wc    sex   dlg   desc
 10  6    cheng-yu   24    11:00  waning   3000   930  1200    870
 11  7    cheng-yu   39    20:40  NEW      3000   900  1200    900
 12  8    cheng-yu   97    16:10  FULL     3000  1190  1200    610
-13  8    cheng-yu   100   05:00  waning   3000   900  1200    900
+13  8    cheng-yu   100   05:00  decaying 3000   900  1200    900
 14  9    cheng-yu   101   10:30  decaying 3000   960  1200    840
 15  9    cheng-yu   103   14:00  decaying 3000   960  1200    840
 16  9    cheng-yu   104   13:00  decaying 3000   960  1200    840
@@ -74,15 +74,19 @@ ch11 and stops everything. Full moon is ch12 and drives everything.
 "Decaying" is the three chapters after a full moon and is slightly
 above waning, not below — see `bible/ledger.md`.
 
-## Ratchet breaks (declared, 8, one per boundary, each spent once)
-- Arc10/11  17-18: 900 → 900 flat
-- Arc8/9    13-14: 900 → 960 up
-- Arc12/13  21-22: 900 → 900 flat
+## Ratchet breaks (declared, 8, all decreases, each spent once)
+- Arc10/11  10-11: 930 → 900 down
+- Arc8/9    12-13: 1190 → 900 down
+- Arc9/10   16-17: 960 → 900 down
+- Arc12/13  20-21: 1050 → 900 down
 - Arc16/17  26-27: 1050 → 900 down
-- Arc21/22  32-33: 900 → 1110 up
 - Arc22/23  33-34: 1110 → 870 down
 - Arc23/24  34-35: 870 → 840 down
-- Arc23/24  35-36: 840 → 840 flat
+- Arc26/27  39-40: 900 → 270 down
+
+Every other pair is up or flat. Flat pairs are legal without
+declaration. Arc 24 carries two declared rows (34-35 down, 35-36
+flat) and is the only arc with more than one.
 
 Two decreases inside Arc 24 are both declared. Arc 24 is the only
 arc carrying more than one break.

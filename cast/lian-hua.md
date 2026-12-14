@@ -22,9 +22,7 @@ the same department, and she is the older and wears them better.
 Knees grey to the shin. Two piercings in the left earlobe and the
 third hole empty.
 
-Marks: coin-of-pale burn at the NAPE, from a pan at eight. Bitten
-thumbnail on the right hand, always the same one, and she keeps it
-bitten.
+Marks: Silver band, plain, wide, left hand, fourth finger. Turned once at the band in ch13 and let go of. Back on by ch15 and never mentioned as absent again. Never carried with the coin in the same hand.
 
 ## body and face
 

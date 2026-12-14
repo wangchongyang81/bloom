@@ -11,7 +11,7 @@ lug at the base for a lanyard that is not fitted. The core is a ring
 of six ceramic discs and it gets hot enough on a run to blister a
 hand that holds it wrong. It is loud — a rising whine that crosses
 into a ring the ear feels rather than hears — and it lays a flat
-zone wherever it points. `eceptor`.
+zone wherever it points. The group calls it the receptor.
 
 Custodian: ALICE. From acquisition to destruction and no one else,
 with two exceptions, both forced, both on the page.
@@ -23,7 +23,7 @@ with two exceptions, both forced, both on the page.
     ch22  dropped     knocked from her hand, skids under a crate
     ch22  recovered   Alice, before the lift off the deck
     ch23-27 carried   Alice
-    ch27-28 used      Ah Feng, abdomen, full; the ring of six
+    ch27-28 used      Ah Feng, abdomen, second detent, held; the ring of six
     ch35  carried     Alice
     ch35  hesitation  drawn, not fired, one page
     ch36  dropped     knocked loose at Xiao He's cross
@@ -39,8 +39,7 @@ fourth again. Alice says so once, in ch27, flat.
 
 ## HAMMER
 
-Cheng Yu's. Claw hammer, tape over the shaft, head black with
-cured blood by ch28. THREE units in the book and never carried
+Cheng Yu's. Claw hammer, tape over the shaft, the third unit's head is black with cured blood by ch28. THREE units in the book and never carried
 between them — he finds one every time and loses it every time.
 
     ch6   first       off the janitor's hook in the equipment corridor
@@ -118,8 +117,21 @@ chapter. Never a background inventory that nobody reads in.
 5. The ring band never leaves her hand and is never used.
 6. Nothing is carried between arcs unless it is on this page.
 7. A draft that invents a prop adds it here before the next chapter.
+
 ## PHONE (Cheng Yu)
 
 His own. Cracked at the lower-left corner, a photograph of Yi Ran open
 on it from ch1 and not closed until ch4. Front right pocket. Carried
 ch1-3, put down in ch4 and not picked up again.
+
+## LIBRARY GLASS
+Fixed. The ground-floor run along the library's rear elevation, seen
+from the service lane. No hand. The ch4-5 obstacle: he can see
+through it and not past it.
+
+## LIBRARY DOOR
+Barred on the library side overnight. Opened from inside at ch5.
+No hand until then.
+
+## LAPTOP
+Generic, not the satcom unit. Broom cupboard, ch8. Cheng Yu's hands.

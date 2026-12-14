@@ -89,7 +89,7 @@ it gives her away to anyone watching.
 1. Never says "maybe". Yes or the number.
 2. Never apologises for the mole check or the smell.
 3. Never runs. Walks fast and lets people catch up.
-4. Never says his name short ("Ran" is his use, not hers). When
+4. Never says his name short except "Yu", and only in the dark. When
    angry she says "Cheng Yu", both syllables, flat.
 5. Never gives a compliment that is not a figure.
 6. Never cries loudly. Cries without changing expression or sound,
@@ -129,7 +129,7 @@ Grey, blue and golden by day 124. Sheds all of them at Arc 24 and carries a whit
 
 ## notes on writing her
 - The mole touch is the tell and it belongs to the withhold in
-  ch15-30. It is used for those lies and for one other, in ch13,
+  ch24-37. It is used for those lies and for one other, in ch13,
   where she says nothing is wrong.
 - Her emission costs blood from the left nostril every time and
   Alice says "the ceiling is the nose."

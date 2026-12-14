@@ -10,18 +10,13 @@ Disabled in ch36 and not killed. Left where he falls and never
 looked at again on the page.
 
 ## bio-data
-Small and spare and neat, 168, arranged the way a man arranges
-himself when he has been looked at by committees. Warm olive, dull,
-papery at the throat and the backs of the hands. Black hair cut
-short and combed flat, grey coming in at the temple in a hard
-straight line rather than a fade, and he does not colour it. Round
-face softened at the jaw, a village face gone thin and sour at the
-mouth. Heavy lids and the eyes deep in the skull. The wire glasses
+Dry and narrow, 176, all the mass gone out of him over twenty years of lab work, arranged the way a man arranges himself when he has been looked at by committees. Warm olive, dull,
+papery at the throat and the backs of the hands. Hair white at the temples and thin on the crown, combed flat across, and he does not colour it. Face long and bonier than Yi Ran's, the same flat nose and wide cheekbones, the mouth sour. Heavy lids and the eyes deep in the skull. The wire glasses
 and the middle-finger push are Yi Ran's most obvious inheritance and
 he has done it since before she was in a pod and neither of them has
 ever noticed.
 
-Marks: a port scar under the left collarbone, three centimetres,
+Marks: a port scar under the right collarbone, three centimetres,
 from the Guardian bond. A burn on the right palm, old, from a
 crucible. The nails kept short and clean and the cuticles bitten in
 a way that matches his daughter's.
@@ -31,9 +26,7 @@ a way that matches his daughter's.
 ### nude anchor
 Thin to the ribs and soft at the belly, hairless chest, nipples
 small and brown and flat. The port scar is the only clean thing on
-him. Pubic hair grey-black and thinning. Cock thin and
-uncircumcised, and he does not advertise it and nobody advertises it
-for him. Knees thin and grey, calves stringy.
+him. Pubic hair grey-black and thinning. Cock pale and lean and long rather than thick, circumcised, hanging loose and low with no weight in it, and he does not advertise it. Knees thin and grey, calves stringy.
 
 He dresses for a building. A high-collar jacket in the HQ and a
 white shirt under it and the cuff buttoned.
@@ -48,7 +41,7 @@ cannot say why.
 ## sounds
 Courteous, level, unhurried, and the courtesy does the work of
 several other registers. Says "Xiao Yi Ran" in full when he wants
-her attention and it is the only formal address in the book. Laugh
+her attention and it is the only formal address in the book. Says "mm" instead of yes. Laugh
 is a short breath and there is not much of it.
 
 In the fight he makes almost no sound at all, and the fight has
@@ -60,26 +53,24 @@ and does not angle away. Sits forward in a chair with the elbows on
 the knees and reads without a light. Turns a pen between two
 fingers and puts it down when he is finished and never before.
 
-## verbal tells (max three, used sparingly)
-1. The figure — the timeline, the count of years, the capacity of a
-   reactor — given flat and early and burying the point underneath.
+### verbal tells (max three, used sparingly)
+1. "Mm." Then a decision, stated as fact, no preamble.
 2. "Would you like to see for yourself?" The invitation that is not
    an invitation.
-3. "Both of those are true." Used once, in ch30, and it is the only
-   generous thing he says.
+3. "Both of those are true." Used once, in ch30.
 
-## six forbidden tics
-1. Never says her name short. "Xiao Yi Ran", whole.
-2. Never touches her without being touched first.
-3. Never says the word "daughter" without a figure attached.
-4. Never raises his voice. Not once, not at the cross, not dying.
-5. Never apologises as a father. Only as a research officer.
-6. Never sits in the room's best chair.
+### six forbidden tics
+1. Never says "sorry" in either register.
+2. Never explains twice.
+3. Never raises his voice, and never whispers either.
+4. Never touches Yi Ran after Arc 19. Not once.
+5. Never calls the Bloom programme a cure. It is a programme.
+6. Never says "home".
 
 ## relationship stubs
 - YI RAN: a subject he has loved, in that order, and the order
   costs him the room in ch36. He is proud of her the way a man is
-  proud of a build.
+  proud of a build. Calls her "Ran" in front of others and "Xiao Yi Ran" when he is being a Guardian and not a father. The switch is the tell.
 - XIAO YI XING: the first one. A working partner before he was a
   son. He built the STYX archive and then spoke to the shell of it
   for two years and never once to the boy.

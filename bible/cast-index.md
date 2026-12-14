@@ -3,8 +3,7 @@
 Function-only. These carry one beat each and are written out. No
 arcs, no relationships beyond the listed one, no continuing props.
 
-All eight are dead by ch22; Ah Rou is infected at ch22 and does not
-die. Tan Wei, Kang Rui, Du Lan, Su Min, Wei Dong and Shen Bo in the
+All eight are dead by ch22. Ah Rou is not one of the eight; she is infected at ch22 and dies there. Tan Wei, Kang Rui, Du Lan, Su Min, Wei Dong and Shen Bo in the
 run to ch22; Zhong Pei at ch10; Guo Ting at ch9. Beatrice and Calico
 are adjuncts, not minors, and go down in ch16.
 
@@ -23,14 +22,14 @@ first, does not argue. Comes back defeated at midnight and is sullen
 in the corner through ch4. Does not apologise. Does not die on the
 page.
 
-## Du Lan — ch2, ch4
+## Du Lan — ch2, ch3, ch4, ch5
 19, first year, statistics. Responsive rather than forceful. Keeps
 the water count in Arc 1 and is good at it and hates it. Goes with
 Wei Dong in ch3 because she counts and the count said library.
 Recounts the mattresses in ch5 among the swingers, gets outclassed
 by Mo Li inside ten minutes, and quietly stops counting anything.
 
-## Kang Rui — ch2, ch4
+## Kang Rui — ch2, ch3, ch4, ch5, ch6
 23, fourth year, vehicle engineering. The one who can drive. Holds
 a trolley in a doorway without being told. Opens his shin on a bolt
 in the ch3 service lane and stays a limping weight through Arc 3.

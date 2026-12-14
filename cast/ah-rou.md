@@ -52,8 +52,7 @@ fringe and the collar and the hands.
 ## sounds
 Fast and high and pushing, one question stacked on another before
 the first is answered, and it never goes down in pitch. Laugh is
-the whole of the character — haughty, high, three syllables, and it
-comes out of her at things that are not funny. It is a small
+the whole of the character — a short "ha!" and she uses it at her own jokes. It is a small
 version of the sound that will later come out of a much larger man.
 
 In sex she narrates her own success out loud and is delighted with
@@ -66,7 +65,7 @@ Never stands square — stands side-on and looks over the shoulder.
 Walks a pace ahead of any adult she is with.
 
 ## verbal tells (max three, used sparingly)
-1. "Big Brain." Cheng Yu, ch19 to ch22, whole name, and it starts as
+1. Cheng Yu, from first meeting, never his name, and never used again after ch22, and it starts as
    mockery and stops being mockery without her noticing.
 2. "What's it do?" Of any object, before anything else, and she has
    already got her hand out.
@@ -108,9 +107,7 @@ floor and the blankets, for an hour, before anyone gets near her, and
 it is the most she has ever spoken in one night.
 
 ## orb state
-Grey at first read in ch22. From the moment she cracks the
-containment she takes the Bund's own variant and the read in ch22 is
-GOLDEN over the grey — the first golden read on the page in the book
+Grey only, whole book. — the first golden read on the page in the book
 after Yi Ran's own. That is how the group knows the Bund is carrying
 the same variant that was put into Yi Ran in ch9.
 
