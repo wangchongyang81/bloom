@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-from paths import FACTS, BIBLE, cast_files, sub
+from paths import FACTS, BIBLE, cast_files, sub, report
 
 F = "_facts.md"
 
 # R-012 — wrapped form
-sub(F, ", golden and white by ch32.", " and golden by ch32.")
+sub("yi-ran.md", "Grey, blue and golden by day 124. Grey, blue, golden and white by ch32. Holds gold and white like Lian Hua's coin is held — as workable stock, held up to the light.", "Grey, blue and golden by day 124. Sheds all of them at Arc 24 and carries a white chest light after. Holds gold like Lian Hua's coin is held — as workable stock, held up to the light.")
 
 # R-006
 sub(F, "Third-year botany-adjacent, Ningbo.", "Third-year genetics, Ningbo.")
@@ -100,7 +100,10 @@ in the book, habit from carrying.""")
 
 # fold the patch
 t = FACTS.read_text()
-FACTS.write_text(t[:t.index("## PATCH §9/§10 — BODY SWAP")] + t[t.index("Cards live in `cards/`"):])
+MARK = "## PATCH §9/§10 — BODY SWAP"
+if MARK in FACTS.read_text():
+    t = FACTS.read_text()
+    FACTS.write_text(t[:t.index(MARK)].rstrip() + "\n\n" + t[t.index("Cards live in `cards/`"):])
 
 # R-014, R-015
 sub(F, "The current body is a corpse out of the Yellow River basin that the dyad took and has not finished.",
@@ -260,3 +263,5 @@ p.write_text(t[:t.index("## ch1 — day 1, 09:20")] + """## ch1 — day 1, 09:20
 """ + t[t.index("## ch2 — day 1, 14:40"):])
 
 print("applied resume")
+
+report()

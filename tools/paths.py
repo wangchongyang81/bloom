@@ -39,6 +39,8 @@ def cast_files():
 def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
+MISSES = []
+
 def sub(name, old, new, required=True):
     p = locate(name)
     t = p.read_text()
@@ -50,5 +52,13 @@ def sub(name, old, new, required=True):
     if norm(new) in norm(t):
         return True
     if required:
-        raise SystemExit(f"MISS {p.name}: {old[:70]!r}")
+        MISSES.append(f"{p.name}: {old[:60]!r}")
     return False
+
+def report():
+    if MISSES:
+        print(f"MISS {len(MISSES)}")
+        for m in MISSES:
+            print(" ", m)
+        raise SystemExit(1)
+    print("all applied")

@@ -1,3 +1,4 @@
+cat > tools/readd_custody.py <<'PY'
 #!/usr/bin/env python3
 import re
 from paths import BIBLE, CARDS, norm
@@ -12,11 +13,11 @@ SYN = {
 custody = {}
 heading = None
 for line in (BIBLE / "inventory.md").read_text().splitlines():
-    h = re.match(r"^## (.+?)(?: $$|$)", line)
+    h = re.match(r"^##\s+(.+?)(?:\s+$$|$)", line)
     if h:
         heading = SYN.get(h.group(1).strip())
         continue
-    m = re.match(r"^\s*ch(\d+)(?:-(\d+))?\s", line)
+    m = re.match(r"^\s*ch(\d+)(?:\s*-\s*(\d+))?", line)
     if m and heading:
         lo = int(m.group(1))
         hi = int(m.group(2) or lo)
@@ -24,6 +25,9 @@ for line in (BIBLE / "inventory.md").read_text().splitlines():
             custody.setdefault(ch, set()).update(heading)
 
 print(f"custody chapters: {len(custody)}")
+for ch in sorted(custody):
+    print(f"  {ch:03d}: {sorted(custody[ch])}")
+
 added = 0
 for ch, props in sorted(custody.items()):
     card = CARDS / f"{ch:03d}.md"
@@ -41,3 +45,4 @@ for ch, props in sorted(custody.items()):
         added += len(new)
         print(f"{card.name}: +{new}")
 print(f"added {added}")
+PY
