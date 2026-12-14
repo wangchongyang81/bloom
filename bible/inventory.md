@@ -119,3 +119,8 @@ chapter. Never a background inventory that nobody reads in.
 5. The ring band never leaves her hand and is never used.
 6. Nothing is carried between arcs unless it is on this page.
 7. A draft that invents a prop adds it here before the next chapter.
+## PHONE (Cheng Yu)
+
+His own. Cracked at the lower-left corner, a photograph of Yi Ran open
+on it from ch1 and not closed until ch4. Front right pocket. Carried
+ch1-3, put down in ch4 and not picked up again.
