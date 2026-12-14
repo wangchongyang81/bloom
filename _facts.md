@@ -43,7 +43,7 @@ calls it the Eighth Moon.
 GEOGRAPHY (locked chain, R3)
 - Ningbo: coastal Zhejiang, south bank of the Yangtze delta, major
   container port. Humid, salt air, container gantries, diesel.
-- Campus: outer district. Nothing above 7 storeys. Open, flat, exposed.
+- Campus (Arcs 1-6 only): outer district. Nothing above 7 storeys. Open, flat, exposed.
 - City: 12-40 storeys, glass, wind corridors, dead lifts.
 - Port: container terminal, Port Administration building, Port Market,
   the tech dealer stall, the master's quarters above the admin floor.
@@ -61,7 +61,7 @@ MOON RULE (author-only; never explained on the page)
 - Waxing gibbous to full: activity climbs, noise climbs.
 - Full moon: pheromones supercharge, individuals become airborne
   vectors, mass orgy, windborne transmission. Most dangerous night.
-- Waning: decays back to baseline over 3 nights.
+- Waning: decays back to baseline over five nights.
 - Show it; do not state it. STYX or Alice may name it once, late.
 
 CLOCK ANCHOR
@@ -147,38 +147,38 @@ PHEROMONE AND CONSCIOUSNESS — HARD CAPS
 
   ## §4 STORY CALENDAR — DAY MAP (signed under R7)
 
-Day 1 = 10 Dec 2026. Total span 134 days. The in-world almanac is
+Day 1 = 10 Dec 2026. Total span 132 days. The in-world almanac is
 truth; no real-world date is printed in prose.
 
 ARC -> DAY
-1  : 1-2
-2  : 3-4
-3  : 5-11
-4  : 12-15
-5  : 16-22
-6  : 23-35
-7  : 36-41     NEW MOON 39-40, the crossing
+1  : 1
+2  : 3
+3  : 5-8
+4  : 12
+5  : 16
+6  : 24
+7  : 39        NEW MOON 39-41, the crossing
 -- Solaris infiltration month 42-96, summarised not dramatised --
-8  : 97-100    FULL MOON 97-98, the saferoom
-9  : 101-106
-10 : 107-112   waning decay 100-102 still in effect
-11 : 113-118
+8  : 97-100    FULL MOON 97-99, the saferoom
+9  : 101-104   decaying
+10 : 107
+11 : 113-115
 12 : 119-120
 13 : 121
-14 : 122-123
+14 : 122
 15 : 124
 16 : 125
 17 : 126
 18 : flashback, undated, sequence order only
-19 : 126-127   DUAL with 20
+19 : 126       DUAL with 20
 20 : 127       DUAL with 19
 21 : 127-128   DUAL with 22
 22 : 128       DUAL with 21
 23 : unclocked, network layer
-24 : 128-129
+24 : 128
 25 : 129
-26 : 130-132
-27 : 133-134
+26 : 130-131
+27 : 132
 
 PHASE WINDOWS (almanac, absolute)
 - 1-26 waning, baseline
@@ -186,8 +186,8 @@ PHASE WINDOWS (almanac, absolute)
 - 39-41 new, motionless window
 - 42-96 waxing, climb
 - 97-99 full, orgy window
-- 100-102 decaying
-- 103-134 waning, baseline
+- 100-104 decaying
+- 105-132 waning, baseline
 
 CLOCK ANCHOR
 - Every card carries hh:mm. 24-hour, no bare "morning".

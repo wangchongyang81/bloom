@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+import sys
+from paths import FACTS, BIBLE, locate, cast_files
+
+def sub(name, old, new, n=1):
+    p = locate(name)
+    t = p.read_text()
+    if old not in t:
+        sys.exit(f"MISS {p.name}: {old[:70]!r}")
+    p.write_text(t.replace(old, new, n))
+
+F = "_facts.md"
+
+# R-012 — wrapped form
+sub(F, """Grey, blue and golden by day 124. Grey, blue, golden and white by
+ch32.""",
+"""Grey, blue and golden by day 124. Grey, blue and golden by ch32.""")
+
+# R-006
+sub(F, "Third-year botany-adjacent, Ningbo.", "Third-year genetics, Ningbo.")
+sub(F, "Fourth-year, logistics and supply-chain adjacent, Ningbo.",
+       "Fourth-year, industrial engineering, Ningbo.")
+
+# R-002 — §9
+sub(F, """163 cm. Round and compact, dense through the hips and the upper arms, no
+waist to speak of. Skin warm olive, glossy on the shoulders, a darker patch
+at the nape from a childhood burn that never evened out. Hair black, thick,
+cut blunt at the jaw and pushed behind the ears — it swings when she turns.
+Face round, cheeks full, mouth small and wide-lipped with a cupid's bow,
+eyes black and slightly upturned. Dimple in the right cheek only. Strong
+short hands, a bitten thumbnail. Two piercings in the left earlobe, one
+empty. Smiles with the whole face, a half second before it is earned.""",
+"""163 cm. Round and compact, dense through the hips and the upper arms, no
+waist to speak of and no wanting one. Warm olive, glossy on the shoulders
+and the backs of the hands. Black hair blunt at the jaw and behind the
+ears. Round face, full cheeks, small wide mouth with a cupid's bow that
+makes the whole face read as amused even when it is not. Black upturned
+eyes. Dimple in the RIGHT cheek only, and it only shows when she means it.
+Mole under the LEFT eye, small. Wire glasses, the same middle-finger push
+as Yi Ran and inherited from the same department, and she is the older and
+wears them better. Knees grey to the shin. Two piercings in the left
+earlobe and the third hole empty. Marks: coin-of-pale burn at the NAPE,
+from a pan at eight. Bitten thumbnail on the right hand, always the same
+one, and she keeps it bitten.""")
+
+sub(F, """Heavy full breasts set wide on a broad ribcage, low, the undersides
+touching the ribs when she leans. Areolae wide and dark with a rough
+pebbled edge, nipples thick and blunt and quick. Soft belly with a
+crease at the waist, rolls when she sits. Pubic hair black and dense
+and cut down short with scissors, ragged. Outer labia full and padded,
+inner lips small and hidden; slick is sparse and clear and she gets
+wet late and then all at once. Clit small, buried, and she needs a
+hand flattened over the whole mound to get anywhere. Buttocks heavy.
+The childhood burn shows as a coin of pale shine on the right shoulder
+blade.""",
+"""Heavy, low, full breasts that sit on the ribs and swing late on the
+turn. Areolae wide and pebbled and darker than the breast, nipples thick
+and quick. Soft belly with a crease where the waist should be and it is
+the part of her she handles most — a flat palm there when she is
+thinking. Pubic hair black, dense, cut short and ragged with scissors.
+Outer labia padded and full and the inner lips hidden inside them. Clit
+small and buried and she needs a flat hand over the whole mound before
+anything pointed will do. Buttocks heavy and wide and she moves from
+them. Slick sparse and clear and it comes late, and then all at once and
+generously, and she is the wettest of the four and the slowest to
+start.""")
+
+# R-002 — §10
+sub(F, """172 cm. Tall and solid and broad through the back, the build of
+someone who has carried everything since she was twelve and has
+paid for none of it in fat. Tan to brown, sun-heavy, freckles across
+the nose bridge and both shoulders and the tops of the forearms.
+Dark brown hair pulled into a low knot and the knot has the tag end
+of something red-brown through it. Broad square jaw, freckled lids,
+green-brown eyes that come with a slow blink that is not
+inattention. Chipped left incisor. Blunt rimmed nails, cut short,
+pencil callus on the middle finger.""",
+"""172 cm. Tall and solid and broad through the back, the build of
+someone who has carried everything since she was twelve and has paid
+for none of it in fat. Tan to brown, sun-heavy, freckles across the
+nose bridge and both shoulders and the tops of the forearms. Dark
+brown hair pulled into a low knot and the knot has the tag end of
+something red-brown through it. Broad square jaw, freckled lids,
+green-brown eyes that come with a slow blink that is not inattention.
+Chipped left incisor. Blunt rimmed nails, cut short, pencil callus on
+the middle finger.""")
+
+sub(F, """Thick heavy breasts that sit low on the ribs and swing when she
+turns. Nipples deep red-brown, crinkled, and they look sucked even
+when they have not been, areolae large and rough. Slack belly with
+the crease worn into it and a faint fan of stretch marks low on
+the left. Pubic hair coarse and untrimmed and grown down to the
+thigh crease. Outer lips heavy and closed, inner small, clit small
+and hooded. Cunt wide and hot and she takes to the base and then
+stops, deliberately, and holds there and the holding is the thing
+she does best. Slick thick and slow and green-white and a lot of
+it once it starts.""",
+"""Thick heavy breasts that sit low on the ribs and swing when she
+turns. Nipples deep red-brown, crinkled, and they look sucked even
+when they have not been, areolae large and rough. Slack belly with
+the crease worn into it and a faint fan of stretch marks low on the
+left. Pubic hair coarse and untrimmed and grown down to the thigh
+crease. Outer lips heavy and closed, inner small, clit small and
+hooded. Cunt wide and hot and she takes to the base and then stops,
+deliberately, and holds there and the holding is the thing she does
+best. Slick thick and slow and green-white and a lot of it once it
+starts. Buttocks dimpled and broad, thighs very thick, ankles thick,
+narrow feet. She stands with her feet further apart than anyone else
+in the book, habit from carrying.""")
+
+# fold the patch
+t = FACTS.read_text()
+FACTS.write_text(t[:t.index("## PATCH §9/§10 — BODY SWAP")] + t[t.index("ch: 016"):])
+
+# R-014, R-015
+sub(F, "The current body is a corpse out of the Yellow River basin that the dyad took and has not finished.",
+       "The current body is a corpse out of the Yellow River basin, five thousand years taken and not finished.")
+sub(F, "6. Never speaks in the presence of M alone; it is one voice or nothing.",
+       "6. Never two voices at once; the mouth and the hand are the one voice's grammar.")
+
+# R-020, R-025
+sub(F, "Alice         | 林爱丽丝 | — (host ID once, Arc 9)                   | ch8",
+       "Alice         | 林爱丽丝 | — (host ID once, ch16)                    | ch16")
+sub(F, "Original (as a name), Omega, SecretOrg, 依兰, 亦燃.",
+       "Original (as a name), Omega, SecretOrg, 依兰, 亦燃, Ning.")
+
+# A1, C11-C16
+for old, new in [
+ ("Xiao He       | 肖和     | —                                        | ch26",
+  "Xiao He       | 肖和     | —                                        | ch30"),
+ ("Xiao Yi Xing  | 肖亦星   | Xing (Yi Ran only, once, Arc 24)         | ch3 mention / ch34 on",
+  "Xiao Yi Xing  | 肖亦星   | Xing (Yi Ran only, once, Arc 24)         | ch14"),
+ ("Ah Feng       | 阿峰     | ge (Ah Rou only)                         | ch21",
+  "Ah Feng       | 阿峰     | ge (Ah Rou only)                         | ch17"),
+ ("Ah Rou        | 阿柔     | —                                        | ch21",
+  "Ah Rou        | 阿柔     | —                                        | ch17"),
+ ("Caesar        | 凯撒     | —                                        | ch24",
+  "Caesar        | 凯撒     | —                                        | ch21"),
+ ("Baelor        | 贝勒     | — (once, Arc 12)                          | ch24",
+  "Baelor        | 贝勒     | — (once, ch21)                           | ch21"),
+ ("STYX          | 斯堤克斯 | —                                      | ch19",
+  "STYX          | 斯堤克斯 | —                                      | ch14 / ch15"),
+ ("OM            | 奥姆     | the organisation (dialogue only)         | ch19 mention / ch27",
+  "OM            | 奥姆     | the organisation (dialogue only)         | ch15 / ch40"),
+ ("Cheng Zhu     | 程祖     | —                                        | ch30",
+  "Cheng Zhu     | 程祖     | —                                        | ch38"),
+ ("Cheng Han     | 程翰     | —                                        | ch30",
+  "Cheng Han     | 程翰     | —                                        | ch38"),
+ ("Bai He        | 白荷     | —                                        | ch15",
+  "Bai He        | 白荷     | —                                        | ch24"),
+ ("Lian Wu       | 莲梧     | —                                        | ch15",
+  "Lian Wu       | 莲梧     | —                                        | ch24"),
+]:
+    sub(F, old, new)
+
+# R-008
+sub(F, "Lian Wu       | 莲梧     | —                                        | ch24",
+       "Lian Wu       | 莲梧     | —                                        | ch24\nQiu Lan       | 邱兰     | —                                        | ch38")
+
+# R-013, I3
+sub(F, """Su Min    | 苏敏   | third year, the Arc 1 saboteur
+Wei Dong  | 魏东   | second year, Su Min's friend, Arc 2 mutineer
+Du Lan    | 杜兰   | first year, keeps the water count
+Kang Rui  | 康睿   | fourth year, the one who can drive
+All four are named survivors of the lecture theatre. Su Min and Wei
+Dong are written out at the end of Arc 2. Du Lan and Kang Rui are
+written out at the end of Arc 3 when the swingers absorb the group.
+No minor survives past Ch 11.""",
+"""Su Min    | 苏敏   | third year, the Arc 1 saboteur
+Wei Dong  | 魏东   | second year, Su Min's friend, Arc 2 mutineer
+Du Lan    | 杜兰   | first year, keeps the water count
+Kang Rui  | 康睿   | fourth year, the one who can drive
+All eight are named survivors of the lecture theatre. Su Min is
+written out at the end of Arc 2. Wei Dong, Du Lan and Kang Rui are
+written out at the end of Arc 3 when the swingers absorb the group.
+No minor survives past Ch 4. Beatrice and Calico are adjuncts, not
+minors, and go down in ch16.""")
+
+# I2
+sub(F, """Corrections to §17 first-use column, which was wrong:
+STYX ch14 (as file name) / ch15 (as speaker). OM "the organisation"
+ch09 / named ch40. Cerebus ch16 first, body ch20.""",
+"""Corrections to §17 first-use column, which was wrong:
+STYX ch14 (as file name) / ch15 (as speaker). OM "the organisation"
+ch15 / named ch40. Cerebus ch16 first, body ch20. Alice ch16.
+Tan Wei ch7. Xiao He ch30. Xiao Yi Xing ch14. Ah Feng and Ah Rou
+ch17. Caesar and Baelor ch21. Cheng Zhu and Cheng Han ch38.
+Bai He and Lian Wu ch24. Qiu Lan ch38. Big Brain ch19-22.""")
+
+# I5
+sub(F, """### ORB STATE
+Grey and blue, whole book, until Arc 24 death — then blue chest
+light only, no body, no orbs.
+
+### relationship stubs""", "### relationship stubs")
+
+# I6
+sub(F, "- - CHENG ZHU:", "- CHENG ZHU:")
+
+# cast files
+sub("mo-li.md", "24, fourth year, industrial engineering", "22, fourth year, industrial engineering")
+sub("mo-li.md", "Dies in ch20.", "Dies in ch10.")
+sub("mo-li.md", "Says his name into Zhong Pei's face in ch20.", "Says his name into Zhong Pei's face in ch10.")
+sub("mo-li.md", "dies in ch20", "dies in ch10")
+sub("mo-li.md", "pays out in ch20", "pays out in ch10")
+sub("alice.md", "pathology student, 22, recruited", "pathology student, 29, recruited")
+sub("xiao-he.md", "54, biomedical", "59, biomedical")
+sub("ah-feng.md", "27. Stoic", "31. Stoic")
+sub("ah-feng.md", "Ten years between them", "Eleven years between them")
+sub("ah-feng.md", "ten years behind him", "eleven years behind him")
+sub("ah-rou.md", "ten years behind him, 18 by nine days", "eleven years behind him, 20 by nine days")
+sub("ah-rou.md", "Ten years and she is still the child", "Eleven years and she is still the child")
+sub("ah-rou.md", "She is 18 by nine days", "She is 20 by nine days")
+sub("cheng-yu.md", "174 and thin", "178 and thin")
+sub("cheng-yu.md", "HIS PARENTS: Cheng Han and Bai He.", "HIS PARENTS: Cheng Han and Qiu Lan.")
+sub("yi-ran.md", "166 cm", "168 cm")
+sub("yi-ran.md", "Medical, third year, top of the cohort", "Medical, second year, top of the cohort")
+sub("jia-bao.md", "178 cm", "175 cm")
+sub("om.md", "Tall, 178, and pared", "Tall, 172, and pared")
+sub("om.md", "alive since the Qin", "alive for five thousand years")
+sub("om.md", "all five fingers spread", "all four fingers spread")
+sub("om.md", "flat and pale as a struck flint", "flat and pale as a struck flint, faintly luminous")
+sub("om.md", "- - CHENG ZHU: the master's pupils and a schoolboy he abandoned in Yunnan and the only human he ever came back to look at once.",
+    "- CHENG ZHU: the disciple, and the founder of the Cheng clan. A schoolboy he abandoned in Yunnan, and the only human he ever came back to look at once.")
+
+# R-021
+sub("cast-index.md", "## Zhong Pei — ch8 to ch20", "## Zhong Pei — ch8 to ch10")
+sub("cast-index.md", "Seduced and killed by Mo Li in ch20", "Seduced and killed by Mo Li in ch10")
+sub("cast-index.md", "## Guo Ting — ch8, ch9, dead off-page into ch29", "## Guo Ting — ch8, ch9, dead off-page into ch10")
+sub("cast-index.md", "## Beatrice — ch16, ch17", "## Beatrice — ch16")
+sub("cast-index.md", "## Calico — ch16, ch17", "## Calico — ch16")
+sub("cast-index.md", """All ten are dead by ch22. Ah Rou, Tan Wei, Kang Rui, Du Lan,
+Su Min, Wei Dong and Shen Bo in the run to ch22; Zhong Pei at ch20;
+Guo Ting at ch29 is the exception and is dead before the sequence
+starts.""",
+"""All eight are dead by ch22; Ah Rou is infected at ch22 and does not
+die. Tan Wei, Kang Rui, Du Lan, Su Min, Wei Dong and Shen Bo in the
+run to ch22; Zhong Pei at ch10; Guo Ting at ch9. Beatrice and Calico
+are adjuncts, not minors, and go down in ch16.""")
+
+# R-019
+for f in cast_files():
+    t = f.read_text()
+    if "### nude anchor" in t or "## body and face" not in t:
+        continue
+    f.write_text(t.replace("## body and face\n", "## body and face\n\n### nude anchor\n", 1))
+
+# F3
+sub("arcs.md", "with a borrowed hammer and three blows", "with the janitor's hammer and three blows")
+
+# F1
+p = BIBLE / "beats.md"
+t = p.read_text()
+p.write_text(t[:t.index("## ch1 — day 1, 09:20")] + """## ch1 — day 1, 09:20, waning — 900/1200/900
+
+1. A lecture that does not finish. Cheng Yu's hands inside a gutted
+   laptop, the AI lecture droning, 09:20. He fixes a neighbour's
+   charging port with a nail file.
+2. Jia Bao beside him, pricing the projector, the chairs, the
+   lecturer's shoes. Told to shut up twice.
+3. Phone face-up: Yi Ran at a birthday, caught mid-laugh. Jia Bao
+   sees it, Cheng Yu turns it over.
+4. Third row, a girl goes ahegao. Two beats of nobody reacting, then
+   laughter. She mounts the boy beside her. Then he goes. Then five
+   more. Then the lecturer.
+5. The room filling from the front, the smell arriving, the aisles
+   blocked, the door not.
+6. Out by the back with Jia Bao and six others. Door shut on it.
+
+""" + t[t.index("## ch2 — day 1, 14:40"):])
+
+print("applied resume")
