@@ -4,9 +4,7 @@ from paths import FACTS, BIBLE, cast_files, sub
 F = "_facts.md"
 
 # R-012 — wrapped form
-sub(F, """Grey, blue and golden by day 124. Grey, blue, golden and white by
-ch32.""",
-"""Grey, blue and golden by day 124. Grey, blue and golden by ch32.""")
+sub(F, ", golden and white by ch32.", " and golden by ch32.")
 
 # R-006
 sub(F, "Third-year botany-adjacent, Ningbo.", "Third-year genetics, Ningbo.")

@@ -39,19 +39,21 @@ for line in (BIBLE / "inventory.md").read_text().splitlines():
     if h:
         heading = SYN.get(h.group(1).strip())
         continue
-    m = re.match(r"^\s*ch(\d+)\s", line)
+    m = re.match(r"^\s*ch(\d+)(?:-(\d+))?\s", line)
     if not (m and heading):
         continue
-    ch = int(m.group(1))
-    if ch not in chapters:
-        fail.append(f"inventory: ch{ch} not in chapter map")
-        continue
-    card = CARDS / f"{ch:03d}.md"
-    if not card.exists():
-        fail.append(f"inventory: ch{ch} has no card")
-        continue
-    if not any(t in norm(card.read_text()).lower() for t in heading):
-        fail.append(f"{card.name}: inventory custody {heading[0]!r} not in beats")
+    lo = int(m.group(1))
+    hi = int(m.group(2) or lo)
+    for ch in range(lo, hi + 1):
+        if ch not in chapters:
+            fail.append(f"inventory: ch{ch} not in chapter map")
+            continue
+        card = CARDS / f"{ch:03d}.md"
+        if not card.exists():
+            fail.append(f"inventory: ch{ch} has no card")
+            continue
+        if not any(t in norm(card.read_text()).lower() for t in heading):
+            fail.append(f"{card.name}: inventory custody {heading[0]!r} not in beats")
 
 if fail:
     print(f"FAIL {len(fail)}")
