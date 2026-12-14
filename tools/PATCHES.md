@@ -30,3 +30,6 @@ until cards exist.9. `names.py` and `tics.py` chapter_files — args go through
 12. `tics.py` lookbehinds are single-backslash `\b` inside a raw
     f-string. `\\b` in a raw string is a literal backslash and the
     lookbehind silently never fires.
+13. `names.py` first-use check is skipped for files under `cards/`.
+    A card describes a chapter; naming a character in the assertions
+    is not a page appearance.

@@ -118,7 +118,10 @@ def check_file(path, people, forbidden, errs, warns):
             ln = body.count("\n", 0, m.start()) + 1
             errs.append(f"{rel}:{ln}: forbidden {tok!r}")
 
+    in_card = path.parent.name == "cards"
     for canon, meta in people.items():
+        if in_card:
+            continue
         first = FIRST_OVERRIDE.get(canon, meta["first"])
         if first is None or first <= ch:
             continue
