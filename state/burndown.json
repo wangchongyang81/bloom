@@ -1,0 +1,1861 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a717 first-use column vs \u00a717c",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A2",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a717b vs cast-index survival",
+   "files": [
+    "bible/_facts.md",
+    "bible/cast-index.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A3",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a717b vs \u00a717d minor count",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A4",
+   "class": 2,
+   "status": "ruled",
+   "title": "\u00a79/\u00a710 body vs swap patch",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A5",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a73b vs \u00a77 white orbs",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A6",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a73b shed vs card 037",
+   "files": [
+    "bible/_facts.md",
+    "cards/037.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A7",
+   "class": 1,
+   "status": "ruled",
+   "title": "M grammar four vs five",
+   "files": [
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A8",
+   "class": 1,
+   "status": "ruled",
+   "title": "OM age Qin vs 5000",
+   "files": [
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A9",
+   "class": 1,
+   "status": "ruled",
+   "title": "OM height",
+   "files": [
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "A10",
+   "class": 2,
+   "status": "ruled",
+   "title": "OM tells and tics",
+   "files": [
+    "bible/om.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B1",
+   "class": 2,
+   "status": "ruled",
+   "title": "Ages",
+   "files": [
+    "bible/mo-li.md",
+    "bible/alice.md",
+    "bible/xiao-he.md",
+    "bible/ah-feng.md",
+    "bible/ah-rou.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B2",
+   "class": 2,
+   "status": "ruled",
+   "title": "Heights",
+   "files": [
+    "bible/cheng-yu.md",
+    "bible/yi-ran.md",
+    "bible/jia-bao.md",
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B3",
+   "class": 1,
+   "status": "ruled",
+   "title": "Fields of study",
+   "files": [
+    "bible/_facts.md",
+    "bible/yi-ran.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B4",
+   "class": 3,
+   "status": "ruled",
+   "title": "Alice identity",
+   "files": [
+    "bible/alice.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B5",
+   "class": 3,
+   "status": "ruled",
+   "title": "Alice tells and tics",
+   "files": [
+    "bible/alice.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B6",
+   "class": 3,
+   "status": "ruled",
+   "title": "Mo Li voice and body",
+   "files": [
+    "bible/mo-li.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B7",
+   "class": 3,
+   "status": "ruled",
+   "title": "Lian Hua voice and body",
+   "files": [
+    "bible/lian-hua.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B8",
+   "class": 3,
+   "status": "open",
+   "title": "Cheng Yu body and tells",
+   "files": [
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B9",
+   "class": 3,
+   "status": "open",
+   "title": "Yi Ran body and tells",
+   "files": [
+    "bible/yi-ran.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B10",
+   "class": 3,
+   "status": "open",
+   "title": "Jia Bao body and tells",
+   "files": [
+    "bible/jia-bao.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B11",
+   "class": 3,
+   "status": "open",
+   "title": "Xiao He facts",
+   "files": [
+    "bible/xiao-he.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B12",
+   "class": 3,
+   "status": "open",
+   "title": "Ah Feng facts",
+   "files": [
+    "bible/ah-feng.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B13",
+   "class": 3,
+   "status": "open",
+   "title": "Ah Rou facts",
+   "files": [
+    "bible/ah-rou.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B14",
+   "class": 3,
+   "status": "open",
+   "title": "Caesar and Xu Fu files",
+   "files": [
+    "bible/caesar.md",
+    "bible/xu-fu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "B15",
+   "class": 1,
+   "status": "ruled",
+   "title": "Nude anchor heading",
+   "files": [
+    "bible/*.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C1",
+   "class": 1,
+   "status": "ruled",
+   "title": "Mo Li death ch20 to ch10",
+   "files": [
+    "bible/mo-li.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C2",
+   "class": 1,
+   "status": "ruled",
+   "title": "Guo Ting death ch29 to ch9",
+   "files": [
+    "bible/cast-index.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C3",
+   "class": 1,
+   "status": "ruled",
+   "title": "Zhong Pei death ch20 to ch10",
+   "files": [
+    "bible/cast-index.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C4",
+   "class": 1,
+   "status": "ruled",
+   "title": "Beatrice Calico ch16 only",
+   "files": [
+    "bible/cast-index.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C5",
+   "class": 2,
+   "status": "open",
+   "title": "Emitter custody chapters",
+   "files": [
+    "bible/inventory.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C6",
+   "class": 2,
+   "status": "open",
+   "title": "Hammer beats",
+   "files": [
+    "bible/inventory.md",
+    "cards/006.md",
+    "cards/023.md",
+    "cards/027.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C7",
+   "class": 2,
+   "status": "open",
+   "title": "Coin recovery beats",
+   "files": [
+    "bible/inventory.md",
+    "cards/016.md",
+    "cards/021.md",
+    "cards/026.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C8",
+   "class": 1,
+   "status": "open",
+   "title": "Satchel in card 010",
+   "files": [
+    "cards/010.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C9",
+   "class": 2,
+   "status": "open",
+   "title": "Satcom laptop beats",
+   "files": [
+    "cards/014.md",
+    "cards/020.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C10",
+   "class": 2,
+   "status": "open",
+   "title": "Phone beats",
+   "files": [
+    "cards/001.md",
+    "cards/004.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C11",
+   "class": 1,
+   "status": "ruled",
+   "title": "Tan Wei first use ch7",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C12",
+   "class": 1,
+   "status": "ruled",
+   "title": "Alice first use ch16",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C13",
+   "class": 1,
+   "status": "ruled",
+   "title": "the organisation first use ch15",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C14",
+   "class": 1,
+   "status": "ruled",
+   "title": "Cerebus first use ch15",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C15",
+   "class": 1,
+   "status": "ruled",
+   "title": "Cheng Zhu first use ch38",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "C16",
+   "class": 1,
+   "status": "ruled",
+   "title": "Xiao Yi Xing first use ch14",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D1",
+   "class": 1,
+   "status": "ruled",
+   "title": "Map break table",
+   "files": [
+    "bible/chapter-map.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D2",
+   "class": 1,
+   "status": "ruled",
+   "title": "Arc 24 decrease count",
+   "files": [
+    "bible/chapter-map.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D3",
+   "class": 1,
+   "status": "ruled",
+   "title": "Ledger four to eight",
+   "files": [
+    "bible/ledger.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D4",
+   "class": 1,
+   "status": "ruled",
+   "title": "Ledger only decreases",
+   "files": [
+    "bible/ledger.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D5",
+   "class": 1,
+   "status": "ruled",
+   "title": "Assertion direction",
+   "files": [
+    "bible/ledger.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D6",
+   "class": 1,
+   "status": "ruled",
+   "title": "POV except five",
+   "files": [
+    "bible/chapter-map.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D7",
+   "class": 1,
+   "status": "ruled",
+   "title": "Calendar 132",
+   "files": [
+    "bible/_facts.md",
+    "bible/chapter-map.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D8",
+   "class": 1,
+   "status": "ruled",
+   "title": "Arc day ranges",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D9",
+   "class": 1,
+   "status": "ruled",
+   "title": "Decaying window",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "D10",
+   "class": 1,
+   "status": "open",
+   "title": "Decaying above waning",
+   "files": [
+    "bible/ledger.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E1",
+   "class": 2,
+   "status": "ruled",
+   "title": "Word count cards to map",
+   "files": [
+    "cards/*.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E2",
+   "class": 2,
+   "status": "ruled",
+   "title": "Sex figures cards to map",
+   "files": [
+    "cards/*.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E3",
+   "class": 2,
+   "status": "ruled",
+   "title": "Dialogue figures cards to map",
+   "files": [
+    "cards/*.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E4",
+   "class": 2,
+   "status": "ruled",
+   "title": "Cards 002-005",
+   "files": [
+    "cards/002.md",
+    "cards/003.md",
+    "cards/004.md",
+    "cards/005.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E5",
+   "class": 1,
+   "status": "open",
+   "title": "Card 006 clock",
+   "files": [
+    "cards/006.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E6",
+   "class": 1,
+   "status": "open",
+   "title": "Card 006 sex_blocks",
+   "files": [
+    "cards/006.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E7",
+   "class": 1,
+   "status": "open",
+   "title": "Card 014 emitter and satcom",
+   "files": [
+    "cards/014.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E8",
+   "class": 1,
+   "status": "open",
+   "title": "Card 022 emitter knockdown",
+   "files": [
+    "cards/022.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E9",
+   "class": 1,
+   "status": "ruled",
+   "title": "Card 037 orb read",
+   "files": [
+    "cards/037.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "E10",
+   "class": 1,
+   "status": "ruled",
+   "title": "Card 036 and 040 sex",
+   "files": [
+    "cards/036.md",
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F1",
+   "class": 2,
+   "status": "ruled",
+   "title": "beats ch1 vs card 001",
+   "files": [
+    "bible/beats.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F2",
+   "class": 2,
+   "status": "open",
+   "title": "arcs Arc 1 vs card 001",
+   "files": [
+    "bible/arcs.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F3",
+   "class": 1,
+   "status": "ruled",
+   "title": "arcs borrowed hammer",
+   "files": [
+    "bible/arcs.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F4",
+   "class": 1,
+   "status": "open",
+   "title": "cheng-yu job ch7 to ch5",
+   "files": [
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F5",
+   "class": 1,
+   "status": "open",
+   "title": "cheng-yu backs her ch9",
+   "files": [
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F6",
+   "class": 1,
+   "status": "open",
+   "title": "cheng-yu village ch25 to ch38",
+   "files": [
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "F7",
+   "class": 1,
+   "status": "open",
+   "title": "beats ch5 hammer fight",
+   "files": [
+    "bible/beats.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "G1",
+   "class": 1,
+   "status": "ruled",
+   "title": "Bai He collision",
+   "files": [
+    "bible/names.md",
+    "bible/_facts.md",
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H1",
+   "class": 1,
+   "status": "ruled",
+   "title": "Ning forbidden",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H2",
+   "class": 1,
+   "status": "ruled",
+   "title": "Alice Lin full form",
+   "files": [
+    "bible/_facts.md",
+    "bible/names.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H3",
+   "class": 1,
+   "status": "open",
+   "title": "Yi Ran partner history",
+   "files": [
+    "bible/yi-ran.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H4",
+   "class": 1,
+   "status": "open",
+   "title": "Cheng Yu marks",
+   "files": [
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H5",
+   "class": 1,
+   "status": "open",
+   "title": "Jia Bao friend history",
+   "files": [
+    "bible/jia-bao.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H6",
+   "class": 1,
+   "status": "open",
+   "title": "Jia Bao consent both",
+   "files": [
+    "bible/jia-bao.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H7",
+   "class": 1,
+   "status": "open",
+   "title": "Lian Hua asked not told",
+   "files": [
+    "bible/lian-hua.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H8",
+   "class": 1,
+   "status": "open",
+   "title": "Xiao He home and cure",
+   "files": [
+    "bible/xiao-he.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H9",
+   "class": 1,
+   "status": "ruled",
+   "title": "Alice greater good",
+   "files": [
+    "bible/alice.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H10",
+   "class": 1,
+   "status": "open",
+   "title": "Mo Li grief",
+   "files": [
+    "bible/mo-li.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H11",
+   "class": 1,
+   "status": "open",
+   "title": "Ah Rou peninsula",
+   "files": [
+    "bible/ah-rou.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H12",
+   "class": 1,
+   "status": "open",
+   "title": "Ah Feng triad history",
+   "files": [
+    "bible/ah-feng.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H13",
+   "class": 1,
+   "status": "open",
+   "title": "Lian Hua survives Arc 3",
+   "files": [
+    "bible/lian-hua.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H14",
+   "class": 1,
+   "status": "open",
+   "title": "Yi Ran pod",
+   "files": [
+    "bible/yi-ran.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H15",
+   "class": 1,
+   "status": "open",
+   "title": "Cheng Yu grey temples",
+   "files": [
+    "bible/cheng-yu.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H16",
+   "class": 1,
+   "status": "open",
+   "title": "Lian Hua safehouse",
+   "files": [
+    "bible/lian-hua.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H17",
+   "class": 1,
+   "status": "open",
+   "title": "Ledge speech objects",
+   "files": [
+    "cards/013.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H18",
+   "class": 1,
+   "status": "open",
+   "title": "Mo Li parents",
+   "files": [
+    "bible/mo-li.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H19",
+   "class": 1,
+   "status": "open",
+   "title": "Caesar speech lock",
+   "files": [
+    "bible/caesar.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H20",
+   "class": 1,
+   "status": "open",
+   "title": "Xiao He speech lock",
+   "files": [
+    "bible/xiao-he.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H21",
+   "class": 1,
+   "status": "open",
+   "title": "OM we thank you",
+   "files": [
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H22",
+   "class": 1,
+   "status": "ruled",
+   "title": "OM eyes both",
+   "files": [
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H23",
+   "class": 1,
+   "status": "open",
+   "title": "Withhold strain Arc 24",
+   "files": [
+    "cards/035.md",
+    "cards/036.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H24",
+   "class": 1,
+   "status": "open",
+   "title": "STYX blue light",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H25",
+   "class": 1,
+   "status": "ruled",
+   "title": "Date anchor",
+   "files": [
+    "bible/chapter-map.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H26",
+   "class": 1,
+   "status": "open",
+   "title": "Dual clock wording",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H27",
+   "class": 1,
+   "status": "ruled",
+   "title": "Moon naming",
+   "files": [
+    "cards/020.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H28",
+   "class": 1,
+   "status": "ruled",
+   "title": "Memphis command ch16",
+   "files": [
+    "cards/016.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H29",
+   "class": 1,
+   "status": "open",
+   "title": "L1 solo",
+   "files": [
+    "cards/001.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H30",
+   "class": 1,
+   "status": "open",
+   "title": "Head rule card 023",
+   "files": [
+    "cards/023.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H31",
+   "class": 1,
+   "status": "open",
+   "title": "Head rule card 014",
+   "files": [
+    "cards/014.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H32",
+   "class": 1,
+   "status": "ruled",
+   "title": "Shed permanent",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H33",
+   "class": 1,
+   "status": "ruled",
+   "title": "Campus rule scope",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H34",
+   "class": 1,
+   "status": "open",
+   "title": "Bund geography",
+   "files": [
+    "cards/020.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H35",
+   "class": 1,
+   "status": "ruled",
+   "title": "Kun Lun snow",
+   "files": [
+    "cards/038.md",
+    "cards/039.md",
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H36",
+   "class": 1,
+   "status": "open",
+   "title": "Memphis smell",
+   "files": [
+    "bible/alice.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H37",
+   "class": 1,
+   "status": "open",
+   "title": "Guardian variant",
+   "files": [
+    "bible/xiao-he.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H38",
+   "class": 1,
+   "status": "open",
+   "title": "G5 injection",
+   "files": [
+    "cards/014.md",
+    "cards/015.md",
+    "cards/016.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H39",
+   "class": 1,
+   "status": "open",
+   "title": "Bloom fluid card 006",
+   "files": [
+    "cards/006.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H40",
+   "class": 1,
+   "status": "open",
+   "title": "Shen Bo proof case",
+   "files": [
+    "cards/006.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H41",
+   "class": 1,
+   "status": "open",
+   "title": "Naming argument",
+   "files": [
+    "cards/014.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H42",
+   "class": 1,
+   "status": "ruled",
+   "title": "Yi Ran white light",
+   "files": [
+    "cards/037.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H43",
+   "class": 1,
+   "status": "ruled",
+   "title": "Cheng Yu white light",
+   "files": [
+    "cards/037.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H44",
+   "class": 1,
+   "status": "open",
+   "title": "Incense sight",
+   "files": [
+    "cards/038.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H45",
+   "class": 1,
+   "status": "open",
+   "title": "Discorporate Alice seen",
+   "files": [
+    "cards/037.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H46",
+   "class": 1,
+   "status": "open",
+   "title": "STYX Alice network",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H47",
+   "class": 1,
+   "status": "open",
+   "title": "Emitter list",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H48",
+   "class": 1,
+   "status": "open",
+   "title": "Potency order",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H49",
+   "class": 1,
+   "status": "open",
+   "title": "Ultimate release cap",
+   "files": [
+    "cards/017.md",
+    "cards/027.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "H50",
+   "class": 1,
+   "status": "open",
+   "title": "Override downward",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I1",
+   "class": 1,
+   "status": "open",
+   "title": "\u00a717c vs arc fields",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I2",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a717c completion",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I3",
+   "class": 1,
+   "status": "ruled",
+   "title": "\u00a717d amends \u00a717b",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I4",
+   "class": 1,
+   "status": "ruled",
+   "title": "Fold the patch",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I5",
+   "class": 1,
+   "status": "ruled",
+   "title": "Duplicate Alice orb block",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I6",
+   "class": 1,
+   "status": "ruled",
+   "title": "Double dash",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I7",
+   "class": 1,
+   "status": "ruled",
+   "title": "Cheng Zhu stub",
+   "files": [
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I8",
+   "class": 1,
+   "status": "ruled",
+   "title": "Lian Hua birth year",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I9",
+   "class": 1,
+   "status": "open",
+   "title": "Cheng Yu birth year",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I10",
+   "class": 1,
+   "status": "open",
+   "title": "Yi Ran birth year",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I11",
+   "class": 1,
+   "status": "open",
+   "title": "Jia Bao birth year",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I12",
+   "class": 1,
+   "status": "open",
+   "title": "Xiao He Ah Feng Ah Rou birth years",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I13",
+   "class": 1,
+   "status": "open",
+   "title": "Caesar birth year",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I14",
+   "class": 1,
+   "status": "open",
+   "title": "Alice birth year",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I15",
+   "class": 1,
+   "status": "ruled",
+   "title": "OM body age",
+   "files": [
+    "bible/_facts.md",
+    "bible/om.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I16",
+   "class": 1,
+   "status": "open",
+   "title": "Bonded before record",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I17",
+   "class": 1,
+   "status": "open",
+   "title": "Small wars",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I18",
+   "class": 1,
+   "status": "open",
+   "title": "Ledger of deaths",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I19",
+   "class": 1,
+   "status": "open",
+   "title": "We means it",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I20",
+   "class": 1,
+   "status": "open",
+   "title": "No given names",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I21",
+   "class": 1,
+   "status": "ruled",
+   "title": "One voice",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I22",
+   "class": 1,
+   "status": "open",
+   "title": "Dying is M's",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I23",
+   "class": 1,
+   "status": "open",
+   "title": "Two of nine hundred",
+   "files": [
+    "bible/_facts.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I24",
+   "class": 1,
+   "status": "open",
+   "title": "Boy of the clan",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I25",
+   "class": 1,
+   "status": "open",
+   "title": "Daughter of the arithmetic",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I26",
+   "class": 1,
+   "status": "open",
+   "title": "Solaris contempt",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I27",
+   "class": 1,
+   "status": "open",
+   "title": "Alive to last page",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I28",
+   "class": 1,
+   "status": "open",
+   "title": "Light fails descent",
+   "files": [
+    "cards/039.md",
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I29",
+   "class": 1,
+   "status": "open",
+   "title": "Offer with arms coming down",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I30",
+   "class": 1,
+   "status": "open",
+   "title": "Agrees to be instrument",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I31",
+   "class": 1,
+   "status": "open",
+   "title": "Body lands",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I32",
+   "class": 1,
+   "status": "open",
+   "title": "Hands locked",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I33",
+   "class": 1,
+   "status": "open",
+   "title": "Orbs fade with light",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I34",
+   "class": 1,
+   "status": "open",
+   "title": "No last word",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I35",
+   "class": 1,
+   "status": "open",
+   "title": "Courtesy fragments",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "I36",
+   "class": 1,
+   "status": "open",
+   "title": "Pressure goes out",
+   "files": [
+    "cards/040.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J1",
+   "class": 1,
+   "status": "closed",
+   "title": "Authority ladder",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J2",
+   "class": 1,
+   "status": "closed",
+   "title": "Patch markers",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J3",
+   "class": 1,
+   "status": "closed",
+   "title": "Card-first drafting",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J4",
+   "class": 1,
+   "status": "closed",
+   "title": "Pre-draft gate",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J5",
+   "class": 1,
+   "status": "closed",
+   "title": "Post-draft gate",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J6",
+   "class": 1,
+   "status": "closed",
+   "title": "Fresh-chat bootstrap",
+   "files": [
+    "state/bootstrap.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J7",
+   "class": 1,
+   "status": "closed",
+   "title": "State file",
+   "files": [
+    "state/burndown.json"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J8",
+   "class": 1,
+   "status": "closed",
+   "title": "One-writer rule",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J9",
+   "class": 1,
+   "status": "closed",
+   "title": "Burn-down list",
+   "files": [
+    "state/burndown.json"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  },
+  {
+   "id": "J10",
+   "class": 1,
+   "status": "closed",
+   "title": "Definition of done",
+   "files": [
+    "state/handoff.md"
+   ],
+   "depends_on": [],
+   "closed_by": null
+  }
+ ]
+}
