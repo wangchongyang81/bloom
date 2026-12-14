@@ -70,7 +70,7 @@ lets them know.
 
 ## verbal tells (max three, used sparingly)
 1. The single word — "gate", "two hours", "again" — flat and whole
-   and the end of the subject.
+   and the end of the subject. Three per chapter.
 2. "Take care of her." To Cheng Yu, twice, and both times it sounds
    like a condition of passage rather than a request.
 3. The count without a number — "one more", and there is always

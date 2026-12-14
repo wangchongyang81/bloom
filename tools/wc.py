@@ -83,7 +83,7 @@ def targets_for(path):
 
 def prose_files(args):
     if args:
-        return [Path(a) for a in args if Path(a).suffix == ".md"]
+        return [Path(a).resolve() for a in args if Path(a).suffix == ".md"]
     out = []
     for p in sorted(PROSE.rglob("ch-*.md")):
         if chapter_no(p) is not None:
