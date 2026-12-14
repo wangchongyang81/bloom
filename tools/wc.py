@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CARDS = ROOT / "cards"
 PROSE = ROOT / "volumes"
 
-MARK = re.compile(r"^\s*$$(SEX|DLG|DESC)$$\s*$", re.M)
+MARK = re.compile(r"^\s*\x5b(SEX|DLG|DESC)\x5d\s*$", re.M)
 BLOCKS = ("sex", "dlg", "desc")
 FLOOR, CEIL = 0.06, 0.40
 GLOBAL = (0.29, 0.31)

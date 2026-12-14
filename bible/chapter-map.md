@@ -66,7 +66,7 @@ ch  arc  pov        day   clock  moon      wc    sex   dlg   desc
 40  27   cheng-yu   132   02:40  waning   3000   270  1200   1530
 
 ## Totals
-12,0000 wc | 36,230 sex (30.19%) | 48,000 dlg (40.0%) | 35,770 desc
+120,000 wc | 36,230 sex (30.19%) | 48,000 dlg (40.0%) | 35,770 desc
 
 ## Moon rule
 Waning is the default and covers 37 of 40 chapters. New moon is
