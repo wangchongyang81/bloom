@@ -203,20 +203,6 @@ the anchor open.
 
 ## §6 CAST — CHENG YU (POV protagonist) — 1/2
 
-## PROFILE-vs-FILE RULE
-Where the retrieved user profile and these files disagree, THE FILES
-WIN. The profile mashup resolves as:
-- role "adjunct", "prices everything", "asks what a thing is worth" ->
-  LIAN HUA (already written, §9). Keep.
-- "dies Arc 6", "kills the mastermind by seduction", "in love with the
-  ex-President" -> MO LI (already written, §10). Keep.
-- 163 cm, round and compact, warm olive, bitten thumbnail, two
-  piercings, burn at nape, dimple right -> MO LI. Keep.
-- mole under left eye, glasses, knees grey to shin -> YI RAN.
-- Lian Hua stays 21, 172 cm, tan to brown, chipped incisor, freckles,
-  ring band. Unchanged.
-No further edits. Cards read the files.
-
 ### bio-data
 18. Male. B. Yunnan, mountain-locked Cheng clan village, 2008.
 Only child. Clan healers, ancestral, spiritual practice, centipede

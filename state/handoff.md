@@ -55,6 +55,16 @@ Keeping `props.py`, `props_custody.py`, `readd_custody.py`,
 from here. Nothing regenerates it. `verify_state.py` catches schema
 and count, not content.
 
+## Workdir of files
+cd /workspaces/bloom/state/handoff.md
+cd /workspaces/bloom/_facts.md
+cd /workspaces/bloom/bible/ledger.md
+cd /workspaces/bloom/bible/chapter-map.md
+cd /workspaces/bloom/bible/names.md
+cd /workspaces/bloom/tools/paths.py
+cd /workspaces/bloom/tools/mkmanifest.py
+cd /workspaces/bloom/tools/verify_state.py
+
 ## Hard-won lesson
 Unchanged: line anchors, `paths.sub`, report every miss, exit non-zero
 at the end. New: a one-shot script that dies on the first miss is
