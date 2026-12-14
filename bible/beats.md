@@ -1,5 +1,5 @@
 cat > bible/beats.md <<'EOF'
-# Beats — ch1 to ch5
+# Beats — ch1 to ch8
 
 Three to six lines a chapter. The card is written from this and the
 card is what the drafter sees. A beat that is not here does not
@@ -61,4 +61,70 @@ happen.
 4. Yi Ran. Contact. She reads him in six seconds and does not make it
    kind.
 5. Lian Hua prices him a job and he does it and does not thank her.
+
+## ch6 — day 8, 03:10, waning — 900/1200/900
+
+1. 03:10. Shen Bo, thin as sticks, stage 4 liver cancer, sleeping in
+   the corner the way the dying sleep.
+2. The death is quiet. Mo Li finds him cold at 04:20 and says his name
+   once and then stops saying anything.
+3. Nobody panics and that is the horror. They have all seen L1 and L1
+   looks like nothing, and he is not getting up, and Cheng Yu is the
+   only one standing.
+4. He sits up. Not fast. The Jam reads wrong — thick, ropy, sour — and
+   Yi Ran says "that's four" and Cheng Yu does not know what four
+   means. It goes for her because of the scent and gets a hand down
+   the front of her shorts and the room watches a woman be had by a
+   corpse.
+5. Cheng Yu's hammer. Wild, twice into the shoulder. The third finds
+   the skull and the thing drops and the socket leaks.
+6. Yi Ran's hands on his face, her shorts still open, her fingers
+   wiped on his cheek before she says anything. Mo Li opens the count.
+   Lian Hua recounts the room aloud and nobody is spared the detail.
+   The misunderstanding is dead before the confession ends and she
+   asks him about it anyway.
+
+## ch7 — day 12, 11:00, waning — 900/1200/900
+
+1. Tan Wei, the bag, and the Scout offer: the Student Leadership is
+   consolidating in the east block and everybody inside gets fed.
+2. The briefing is jargon — carriers, functionals, Jams — and he is
+   impatient about it. He counts the sixteen and wants names.
+3. Cheng Yu hears a vocabulary he did not have and names the thing
+   under his breath: Jam. Mo Li hears it and adopts it and it is the
+   group's by dark.
+4. The whiteboard: one to five, what still works, what does not, the
+   L4 flip. Lian Hua's coin out and over her fingers and she prices
+   the whole plan at four days and Wei does not like it. Yi Ran pushes
+   back — Jam is a nice word for a symptom and nothing is measured.
+5. Above them, two men in clean Student Leadership jackets who never
+   write anything down. They speak to nobody. Cheng Yu notices and
+   says nothing.
+6. Lian Hua and Jia Bao in a maintenance stairwell, short, hard,
+   restrained, the stair rail taking her weight and her hand over his
+   mouth. Cheng Yu and Yi Ran share the second watch and she asks him
+   plainly about the swinger thing and he gives it up inside three
+   sentences.
+
+## ch8 — day 16, 19:20, waning — 900/1200/900
+
+1. East block. Eight hundred through ch7, a thousand by today, and
+   Guo Ting asleep at a table with his glasses off and a rota under
+   his hand.
+2. Zhong Pei runs the room instead. Cheerful, tireless, remembers
+   names. Cheng Yu likes him for two days and Yi Ran does not.
+3. The three wings, priced out loud by Lian Hua: stay and hold, leave
+   for the docks, break for the country. Zhong Pei feeds all three and
+   commits to none.
+4. Mo Li and Guo Ting are not discreet by nightfall. She sits in his
+   lap in the open while he works and nobody makes her move.
+5. The broom cupboard and the camera relay — every corridor. The two
+   clean-jacket men are in the frame, still silent, now with
+   clipboards, walking out at the gate shift for the third time. He
+   reports it to Zhong Pei and Zhong Pei thanks him and does nothing.
+6. Mo Li and Guo Ting, last night before the vote and neither of them
+   knows it. She is on top and loud and she names him and he keeps
+   saying her name back. At the gate, three arrivals together, one L4
+   flipped mid-check, both hands under Yi Ran's jacket before anyone
+   moves.
 EOF
