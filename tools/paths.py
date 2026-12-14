@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,3 +35,15 @@ def md_files():
 
 def cast_files():
     return sorted(CAST.glob("*.md"))
+
+def norm(s):
+    return re.sub(r"\s+", " ", s).strip()
+
+def sub(name, old, new):
+    p = locate(name)
+    t = p.read_text()
+    pat = re.compile(r"\s+".join(re.escape(w) for w in old.split()))
+    m = pat.search(t)
+    if not m:
+        raise SystemExit(f"MISS {p.name}: {old[:70]!r}")
+    p.write_text(t[:m.start()] + new + t[m.end():])

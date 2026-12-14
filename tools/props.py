@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import re, sys
-from paths import BIBLE, CARDS
+from paths import BIBLE, CARDS, norm
 
 fail = []
 cards = sorted(CARDS.glob("*.md"))
@@ -21,9 +21,9 @@ for card in cards:
     if not m:
         fail.append(f"{card.name}: no props field")
         continue
-    body = text[:m.start()]
+    body = norm(text[:m.start()]).lower()
     for prop in [p.strip() for p in m.group(1).split(",") if p.strip()]:
-        if prop.lower() not in body.lower():
+        if norm(prop).lower() not in body:
             fail.append(f"{card.name}: prop {prop!r} not in any beat")
 
 for line in (BIBLE / "inventory.md").read_text().splitlines():
@@ -32,7 +32,7 @@ for line in (BIBLE / "inventory.md").read_text().splitlines():
         fail.append(f"inventory: ch{m.group(1)} not in chapter map")
 
 if fail:
-    print("FAIL")
+    print(f"FAIL {len(fail)}")
     [print(" ", f) for f in fail]
     sys.exit(1)
 print(f"OK {len(cards)} cards, {len(chapters)} chapters")

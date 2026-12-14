@@ -1,13 +1,5 @@
 #!/usr/bin/env python3
-import sys
-from paths import FACTS, BIBLE, locate, cast_files
-
-def sub(name, old, new, n=1):
-    p = locate(name)
-    t = p.read_text()
-    if old not in t:
-        sys.exit(f"MISS {p.name}: {old[:70]!r}")
-    p.write_text(t.replace(old, new, n))
+from paths import FACTS, BIBLE, cast_files, sub
 
 F = "_facts.md"
 

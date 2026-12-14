@@ -1,13 +1,5 @@
 #!/usr/bin/env python3
-import sys
-from paths import CARDS
-
-def sub(name, old, new):
-    p = CARDS / name
-    t = p.read_text()
-    if old not in t:
-        sys.exit(f"MISS {name}: {old[:70]!r}")
-    p.write_text(t.replace(old, new, 1))
+from paths import sub
 
 sub("037.md", "orbs: Cheng Yu's FULL SET seen and described; Yi Ran's gone white and gold-less; STYX's single blue chest light",
     "orbs: none — both shed at Arc 24; Cheng Yu and Yi Ran carry a white chest light; STYX's single blue chest light")
