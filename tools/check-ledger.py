@@ -158,10 +158,10 @@ def run(rs, br, so, env, head, text):
 
     by = {r["ch"]: r["sex"] for r in rs}
     for i in range(1, n):
-        if by[i] < by[i + 1] and (i, i + 1) not in br:
-            e.append(f"undeclared rise ch{i}->ch{i + 1}: {by[i]}->{by[i + 1]}")
+        if by[i] > by[i + 1] and (i, i + 1) not in br:
+            e.append(f"undeclared fall ch{i}->ch{i + 1}: {by[i]}->{by[i + 1]}")
         if by[i] > by[i + 1] and (i, i + 1) in br:
-            w.append(f"declared break ch{i}-{i + 1} still decreases")
+            w.append(f"declared break ch{i}-{i + 1} falls {by[i]}->{by[i + 1]}")
     for pair in br:
         if pair not in {(i, i + 1) for i in range(1, n)}:
             e.append(f"declared break {pair[0]}-{pair[1]} is not a pair")

@@ -31,6 +31,10 @@ break. Declared breaks, four, one per boundary, none reused:
     26-27    Arc16/17    1050 → 900      down
     33-34    Arc22/23    1110 → 870      down
     34-35    Arc23/24    870 → 840       down
+    12-13    Arc8/9      1190 → 900      down
+    16-17    Arc9/10     960 → 900       down
+    20-21    Arc12/13    1050 → 900      down
+    39-40    Arc26/27    900 → 270       down
 
 Every other pair is up or flat. Flat pairs are legal without
 declaration; the four above are the only decreases in the book.
@@ -101,8 +105,8 @@ ending.
     assert abs(total.sex / total.wc - 0.30) <= 0.01
     assert sum(dlg, chs) == 48000
     assert all(ch.dlg == 1200)
-    assert pair_count(breaks) == 4
-    assert set(breaks) == {10-11, 26-27, 33-34, 34-35}
+   assert pair_count(breaks) == 8
+    assert set(breaks) == {10-11, 12-13, 16-17, 20-21, 26-27, 33-34, 34-35, 39-40}
     for i in 1..39:
         assert sex(i) >= sex(i+1) or pair(i, i+1) in breaks
     assert all(len(run) <= 2 for run in sober_runs)
