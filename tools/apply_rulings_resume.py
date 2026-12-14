@@ -102,7 +102,7 @@ in the book, habit from carrying.""")
 
 # fold the patch
 t = FACTS.read_text()
-FACTS.write_text(t[:t.index("## PATCH §9/§10 — BODY SWAP")] + t[t.index("ch: 016"):])
+FACTS.write_text(t[:t.index("## PATCH §9/§10 — BODY SWAP")] + t[t.index("Cards live in `cards/`"):])
 
 # R-014, R-015
 sub(F, "The current body is a corpse out of the Yellow River basin that the dyad took and has not finished.",

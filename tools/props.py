@@ -15,9 +15,16 @@ for line in (BIBLE / "chapter-map.md").read_text().splitlines():
 if not chapters:
     sys.exit("FAIL: chapter map parsed to zero")
 
+SYN = {
+    "EMITTER": ["emitter"], "HAMMER": ["hammer"],
+    "FIRE AXE": ["fire axe", "axe"], "COIN": ["coin"],
+    "RING BAND": ["ring band"], "SATCHEL": ["satchel"],
+    "SATCOM LAPTOP": ["satcom"], "PHONE": ["phone"],
+}
+
 for card in cards:
     text = card.read_text()
-    m = re.search(r"^props:\s*(.+)$", text, re.M)
+    m = re.search(r"^props:[ \t]*(.*)$", text, re.M)
     if not m:
         fail.append(f"{card.name}: no props field")
         continue
@@ -26,10 +33,25 @@ for card in cards:
         if norm(prop).lower() not in body:
             fail.append(f"{card.name}: prop {prop!r} not in any beat")
 
+heading = None
 for line in (BIBLE / "inventory.md").read_text().splitlines():
+    h = re.match(r"^## (.+?)(?: $$|$)", line)
+    if h:
+        heading = SYN.get(h.group(1).strip())
+        continue
     m = re.match(r"^\s*ch(\d+)\s", line)
-    if m and int(m.group(1)) not in chapters:
-        fail.append(f"inventory: ch{m.group(1)} not in chapter map")
+    if not (m and heading):
+        continue
+    ch = int(m.group(1))
+    if ch not in chapters:
+        fail.append(f"inventory: ch{ch} not in chapter map")
+        continue
+    card = CARDS / f"{ch:03d}.md"
+    if not card.exists():
+        fail.append(f"inventory: ch{ch} has no card")
+        continue
+    if not any(t in norm(card.read_text()).lower() for t in heading):
+        fail.append(f"{card.name}: inventory custody {heading[0]!r} not in beats")
 
 if fail:
     print(f"FAIL {len(fail)}")

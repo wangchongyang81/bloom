@@ -39,11 +39,16 @@ def cast_files():
 def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
-def sub(name, old, new):
+def sub(name, old, new, required=True):
     p = locate(name)
     t = p.read_text()
     pat = re.compile(r"\s+".join(re.escape(w) for w in old.split()))
     m = pat.search(t)
-    if not m:
+    if m:
+        p.write_text(t[:m.start()] + new + t[m.end():])
+        return True
+    if norm(new) in norm(t):
+        return True
+    if required:
         raise SystemExit(f"MISS {p.name}: {old[:70]!r}")
-    p.write_text(t[:m.start()] + new + t[m.end():])
+    return False
