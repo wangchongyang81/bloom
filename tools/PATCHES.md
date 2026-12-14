@@ -20,4 +20,13 @@ A fresh session must read this before touching tools/ or bible/.
 8. `.gitignore` — `__pycache__/`, `*.pyc`.
 
 Expected clean run: `0 errors`, 8 break warnings, 40 card warnings
-until cards exist.
+until cards exist.9. `names.py` and `tics.py` chapter_files — args go through
+   `.resolve()`, same defect and same fix as item 2.
+10. `names.py` forbidden parser — stops at the first blank line. It
+    was swallowing the paragraph under the list and banning `never`,
+    `stands`, `alone`, `does`.
+11. `tics.py` — both pattern builds carry `(?<!\bCheng )` and
+    `(?<!\bYi )` lookbehinds so `Ran` does not match inside `Yi Ran`.
+12. `tics.py` lookbehinds are single-backslash `\b` inside a raw
+    f-string. `\\b` in a raw string is a literal backslash and the
+    lookbehind silently never fires.

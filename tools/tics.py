@@ -91,7 +91,7 @@ def load():
 
 def chapter_files(args):
     if args:
-        return [Path(a) for a in args if Path(a).suffix == ".md"]
+        return [Path(a).resolve() for a in args if Path(a).suffix == ".md"]
     out = []
     for d in SCAN_DIRS:
         p = ROOT / d
@@ -125,7 +125,7 @@ def check_file(path, chars, errs, warns):
             for q in tell["quoted"]:
                 if tell["chapters"] and ch not in tell["chapters"]:
                     continue
-                pat = re.compile(re.escape(q))
+                pat = re.compile(rf"(?<!\bCheng )(?<!\bYi ){re.escape(q)}")
                 for idx, para in paragraphs(body):
                     if pat.search(para) and speaks(name, para):
                         hits[q] = hits.get(q, 0) + 1
@@ -141,7 +141,7 @@ def check_file(path, chars, errs, warns):
             if tic["chapters"] and ch in tic["chapters"]:
                 continue
             for q in tic["quoted"]:
-                pat = re.compile(re.escape(q))
+                pat = re.compile(rf"(?<!\bCheng )(?<!\bYi ){re.escape(q)}")
                 for idx, para in paragraphs(body):
                     if pat.search(para) and speaks(name, para):
                         errs.append(f"{rel}: {name} forbidden {q!r} "

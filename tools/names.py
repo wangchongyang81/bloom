@@ -54,7 +54,10 @@ def load():
                 "raw_first": first,
             }
         if mode and mode.startswith("forbidden"):
-            if line and not line.startswith("#"):
+            if not line:
+                mode = None
+                continue
+            if not line.startswith("#"):
                 for tok in re.split(r"[,\s]+", line):
                     tok = tok.strip(" .")
                     if tok and tok not in ("and", "as", "a", "name"):
@@ -83,7 +86,7 @@ ALICE_PAIR = re.compile(r"\bAlice\b(?! Lin)")
 
 def chapter_files(args):
     if args:
-        return [Path(a) for a in args if Path(a).suffix == ".md"]
+        return [Path(a).resolve() for a in args if Path(a).suffix == ".md"]
     out = []
     for d in SCAN_DIRS:
         p = ROOT / d
