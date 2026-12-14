@@ -17,6 +17,7 @@ BIBLE = _dir("bible")
 CAST = _dir("cast")
 VOICE = _dir("voice")
 CARDS = _dir("cards")
+VOLUMES = _dir("volumes")
 
 DIRS = (ROOT, BIBLE, CAST, VOICE, CARDS)
 
@@ -29,12 +30,15 @@ def locate(name):
 
 def md_files():
     out = [FACTS]
-    for d in (BIBLE, CAST, VOICE, CARDS):
+    for d in (BIBLE, CAST, VOICE, CARDS, VOLUMES):
         out += sorted(d.glob("*.md"))
     return out
 
 def cast_files():
     return sorted(CAST.glob("*.md"))
+
+def volumes_files():
+    return sorted(VOLUMES.glob("*.md"))
 
 def norm(s):
     return re.sub(r"\s+", " ", s).strip()

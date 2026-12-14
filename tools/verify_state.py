@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import hashlib, json, sys
-from paths import ROOT, md_files
+from paths import ROOT, CARDS, VOLUMES, md_files
 
 MANIFEST = ROOT / "state" / "manifest.sha256"
 BURNDOWN = ROOT / "state" / "burndown.json"
@@ -24,6 +24,9 @@ def main():
             continue
         if hashlib.sha256(p.read_bytes()).hexdigest() != h:
             bad.append(f"CHANGED {rel}")
+    for v in sorted(VOLUMES.glob("*.md")):
+        if not (CARDS / v.name).exists():
+            bad.append(f"ORPHAN volume {v.name} has no card")
     if bad:
         print("FAIL")
         [print(" ", b) for b in bad]
@@ -45,7 +48,7 @@ def main():
     if len(ids) < 150:
         print(f"FAIL: burndown truncated at {len(ids)}")
         return 1
-    print(f"OK {len(ids)} items, {len(lines)} files")
+    print(f"OK {len(ids)} items, {len(lines)} files, {len(list(VOLUMES.glob('*.md')))} volumes")
     return 0
 
 sys.exit(main())
