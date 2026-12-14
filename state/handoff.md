@@ -25,3 +25,4 @@ and past its first-use chapter. Five tools green. Split on target. Patch log cur
 open, ruled, closed, blocked, wontfix.
 A fresh chat may move ruled→closed or open→ruled. It may not add items.
 It may not re-open a ruled item.
+EOF

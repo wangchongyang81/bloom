@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-import hashlib
-from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent
-out = []
-for p in sorted(ROOT.joinpath("bible").rglob("*")):
-    if p.is_file():
-        out.append(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(ROOT)}")
+import hashlib, sys
+from paths import ROOT, md_files, cast_files
+
+files = md_files()
+if len(cast_files()) < 10:
+    sys.exit(f"FAIL: only {len(cast_files())} cast files")
+if len(files) < 40:
+    sys.exit(f"FAIL: only {len(files)} markdown files total")
+
+out = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(ROOT)}" for p in files]
 ROOT.joinpath("state/manifest.sha256").write_text("\n".join(out) + "\n")
-print(f"hashed {len(out)} files")
+print(f"hashed {len(files)} files")
