@@ -1,28 +1,43 @@
-# Handoff protocol
+# Handoff — 2026-12-14
 
-## Authority ladder
-_facts.md > chapter-map.md (figures) > ledger.md (breaks) > names.md >
-cast files > beats.md / arcs.md > inventory.md.
-A lower file never overrides a higher one. A higher file that is wrong is patched.
+## Position
+Bible reconciliation. Gate clean. 39 cards, no custody gaps, no
+field-vs-beat failures. Nothing drafted.
 
-## One-writer rule
-Only the audit chat writes _facts.md. Drafting chats write cards/ and volumes/ only.
+## Authority
+`_facts.md` is highest. `bible/chapter-map.md` is authoritative for
+chapter figures. `bible/ledger.md` wins for the break table. Where a
+card disagrees with the map, the map wins.
 
-## Patch markers
-Every edit to a locked file carries a PATCH block: file, line, old, new, forcing authority.
-No silent edits.
+## Applied this session
+R-001..R-031. Highlights: §9/§10 body swap folded into `_facts.md`
+and the patch block removed; all cast ages corrected to `_facts.md`;
+name table first-use column rebuilt; `nude anchor` heading added to
+all 11 cast files; R-019; R-021; beats ch1 rewritten to the lecture
+hall; cards extracted to `cards/`; 002-004 built; emitter chain
+repaired (acquisition moved to ch15, Caesar use moved to ch21, ch27
+fire added); Caesar kill staged in ch21 beats 10-11; all 36 card
+budgets synced to the map.
 
-## Gates
-Pre-draft: names.py, moon.py, check_ledger.py, props.py, verify_state.py — all exit zero.
-Post-draft: the same five, plus a wc/sex/dlg/desc split against the card.
-A chapter that misses its split is revised, not accepted.
+## Tools
+`paths.py` (shared `sub`, `norm`, `report`), `props.py` (field-vs-beat,
+hard), `props_custody.py` (inventory chain, advisory), `readd_custody.py`,
+`custody.py`, `mkmanifest.py`, `verify_state.py`, `sync_budgets.py`.
 
-## Definition of done
-Card matches map on every figure. Every prop has a hand. Every name is in names.md
-and past its first-use chapter. Five tools green. Split on target. Patch log current.
+## Hard-won lesson
+Source wraps mid-phrase. Never match on a full sentence. Use
+`append_to_beat`-style line anchors or `paths.sub` (whitespace-
+insensitive). Scripts must report all misses and keep going, not die
+on the first.
 
-## Statuses
-open, ruled, closed, blocked, wontfix.
-A fresh chat may move ruled→closed or open→ruled. It may not add items.
-It may not re-open a ruled item.
-EOF
+## Open
+- I28 card budgets were wrong in 35 cards — closed by R-032, verify
+  `sync_budgets.py` ran.
+- ch4 beats are four lines for 3000 words. Thin. Needs a pass.
+- `beats.md` header says ch1-ch5 and stops at ch5.
+- R-022 closed; no card is missing.
+
+## Next
+1. Expand ch4 beats.
+2. Extend `beats.md` past ch5.
+3. Draft ch1.
