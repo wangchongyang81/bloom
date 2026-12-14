@@ -46,6 +46,9 @@ Calico    | 卡利可 | ch16
 
 ## Places and factions
 Hangzhou | 杭州 | Ningbo | 宁波 | Shanghai | 上海 | Yunnan | 云南 | Kun Lun | 昆仑
+
+University city is NINGBO (`_facts.md` R3). Hangzhou stays legal
+but is not the campus.
 The Bund | 外滩号 | Solaris | 索拉里斯 | OM | 奥姆组织
 
 ## Forbidden strings

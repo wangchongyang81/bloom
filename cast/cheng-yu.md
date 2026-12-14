@@ -19,7 +19,7 @@ in a heavy fringe and pushed back when it annoys him. Myopia and no
 glasses because he has never had the money. Round face and the
 village in it, a wide mouth, a jaw with no corner to it. Education 
 route is Yunnan village -> Shanghai for secondary ->
-Hangzhou on scholarship. Hangzhou is not named in his file as a
+Ningbo on scholarship. Ningbo is not named in his file as a
 point of pride; he is a scholarship case there.
 
 Marks: healed cuts on both thumbs and the base of the left index,

@@ -9,7 +9,7 @@ Nobody on the page knows what the Bloom is.
 
 ## Alive
 - Cheng Yu — 18, first year, Computer Engineering, AI specialisation,
-  scholarship. Yunnan village, via Shanghai, now Hangzhou. POV.
+  scholarship. Yunnan village, via Shanghai, now Ningbo. POV.
 - Jia Bao — 18, same cohort. ENTERS THIS CHAPTER. First use ch2.
 - Du Lan — 19, first year, statistics. Starts the water count.
 - Kang Rui — 23, fourth year, vehicle engineering. Holds a trolley.
@@ -28,7 +28,7 @@ Lian Hua, Mo Li (ch5). Alice (ch8). STYX (ch14). Ah Feng, Ah Rou
 (ch17). Caesar (ch21). Xiao He (ch30).
 
 ## Location
-Hangzhou, University campus, Cheng Yu's residence hall, fourth floor
+Ningbo, University campus, Cheng Yu's residence hall, fourth floor
 and the ground floor. The hall is filling with people.
 
 ## Hands

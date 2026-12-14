@@ -6,7 +6,7 @@ Do not write past the paragraph.
 
 ## Arc 1 — ch1, ch2 — the hall
 
-Day 1. Cheng Yu's residence hall, Hangzhou, the morning the Bloom
+Day 1. Cheng Yu's residence hall, Ningbo, the morning the Bloom
 breaks. He has spent four months scouring the University for Yi Ran
 and has a photograph of her and nothing else. The hall fills with
 people who do not know what is happening and one who does: Su Min,
