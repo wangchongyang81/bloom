@@ -1516,7 +1516,7 @@ surname-then-given. Given-then-surname only in formal address.
 ### PEOPLE — canonical | CJK | permitted short forms | first use
 Cheng Yu      | 程宇   | Yu (Yi Ran, dark); Big Brain (Ah Rou, to 13) | ch1
 Yi Ran        | 肖依然 | Ran (Cheng Yu, calm)                     | ch1
-Jia Bao       | 文嘉宝 | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/cap) | ch2
+Jia Bao       | 文嘉宝 | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/cap) | ch1
 Lian Hua      | 莲华   | —                                        | ch5
 Mo Li         | 茉莉   | —                                        | ch5
 Alice         | 林爱丽丝 | — (host ID once, ch16)                    | ch16

@@ -13,7 +13,7 @@ canonical | CJK | permitted short forms | first use
 
 Cheng Yu      | 程宇     | Yu (Yi Ran, only when dark); Big Brain (Ah Rou, ch19-22) | ch1
 Yi Ran        | 肖依然   | Ran (Cheng Yu, only when calm)                           | ch1
-Jia Bao       | 文嘉宝   | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/ch max)          | ch2
+Jia Bao       | 文嘉宝   | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/ch max)          | ch1
 Lian Hua      | 莲华     | —                                                        | ch5
 Mo Li         | 茉莉     | —                                                        | ch5
 Alice         | 林爱丽丝 | — (host ID, ch15 once)                                   | ch15
