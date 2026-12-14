@@ -79,8 +79,8 @@ task, bent, patient, and the change is fast enough to be startling.
    it and comes back with a red nose and a joke. The ch13 exception
    is the forearm over the face and is not to be repeated.
 4. Never eats without handing something to someone first.
-5. Never holds the emitter. Never once, whole book. The axe is his
-   and the fire axe is his and that is all he can do.
+5. Never holds the emitter permanently. The axe is his
+   and the fire axe is his and that is all he usually does.
 6. Never addresses Yi Ran directly when he can address her
    sideways — she frightens him and he is not wrong to be
    frightened.

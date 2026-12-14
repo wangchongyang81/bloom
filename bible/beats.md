@@ -71,8 +71,7 @@ happen.
 3. Nobody panics and that is the horror. They have all seen L1 and L1
    looks like nothing, and he is not getting up, and Cheng Yu is the
    only one standing.
-4. He sits up. Not fast. The Jam reads wrong — thick, ropy, sour — and
-   Yi Ran says "that's four" and Cheng Yu does not know what four
+4. He sits up. Not fast. The Jam reads wrong — pouring, rank — and Yi Ran says "that's five" and Cheng Yu does not know what five
    means. It goes for her because of the scent and gets a hand down
    the front of her shorts and the room watches a woman be had by a
    corpse.
@@ -88,14 +87,13 @@ happen.
 
 1. Tan Wei, the bag, and the Scout offer: the Student Leadership is
    consolidating in the east block and everybody inside gets fed.
-2. The briefing is jargon — carriers, functionals, Jams — and he is
-   impatient about it. He counts the sixteen and wants names.
+2. The briefing is jargon — carriers, functionals — and he is impatient about it. He counts the sixteen and wants names.
 3. Cheng Yu hears a vocabulary he did not have and names the thing
    under his breath: Jam. Mo Li hears it and adopts it and it is the
    group's by dark.
 4. The whiteboard: one to five, what still works, what does not, the
    L4 flip. Lian Hua's coin out and over her fingers and she prices
-   the whole plan at four days and Wei does not like it. Yi Ran pushes
+   the whole plan at four days and Wei Dong does not like it. Yi Ran pushes
    back — Jam is a nice word for a symptom and nothing is measured.
 5. Above them, two men in clean Student Leadership jackets who never
    write anything down. They speak to nobody. Cheng Yu notices and

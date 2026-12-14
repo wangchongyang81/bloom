@@ -19,8 +19,7 @@ ch3 and is not seen again. Grey orbs, never read.
 21, second year, mechanical. Broad, loud, obstinate, holds a grudge
 with both hands. Runs the ch3 mutiny and takes four with him — goes
 first, does not argue. Comes back defeated at midnight and is sullen
-in the corner through ch4. Does not apologise. Does not die on the
-page.
+in the corner through ch4. Does not apologise. Dies off-page in the run to ch22.
 
 ## Du Lan — ch2, ch3, ch4, ch5
 19, first year, statistics. Responsive rather than forceful. Keeps
@@ -38,14 +37,13 @@ Says almost nothing and is the most useful of the four.
 ## Shen Bo — ch6 only
 24, postgraduate, genetics. In the swinging group before the
 outbreak. Stage 4 liver cancer and thin as sticks. Dies in his
-sleep in ch6 and sits up twenty minutes later at a Jam that reads
-thick, ropy and sour. Reaches Yi Ran before anyone moves and gets a
+sleep in ch6 and sits up twenty minutes later at a Jam that reads pouring and rank. Reaches Yi Ran before anyone moves and gets a
 hand inside her shorts. Dies again under Cheng Yu's hammer.
 
 ## Tan Wei — ch7 only
 20, second year, public policy. Student Leadership scout runner.
 Impatient briefing voice, jargon by the handful — carriers,
-functionals, Jams. Wants sixteen names and gets them. Walks out mid
+functionals. Wants sixteen names and gets them. Walks out mid
 sentence. He is the first SL face the Survivors meet and the
 shallowest.
 
@@ -60,7 +58,7 @@ goes. Gentlest voice in a room he is destroying. Seduced and killed by Mo Li in 
 ## Xu Fu — ch29 only
 The Qin court alchemist. The host the dyad is in at the pass and not the
 current body. Walks south-west with Cheng Zhu and the classmates. One
-line, one frame, a face that is not the 1940s face. No orbs read.
+line, one frame, a face that is not the current body's. No orbs read.
 
 ## Guo Ting — ch8, ch9, dead off-page into ch10
 24, postgraduate, civil engineering. SL president. Tired the way an
@@ -86,8 +84,7 @@ lands. Same end as Beatrice, same overridden bond, and hates it.
 ## Rules for these
 - No CJK on the page for any of them; the table in `names.md`
   carries the forms and nothing here repeats them.
-- No given name used by a Survivor except "Zhong Pei" and
-  "Guo Ting" by Mo Li.
+- No given name used by a Survivor except "Shen Bo" once by Mo Li (ch6), and "Zhong Pei" and "Guo Ting" by Mo Li.
 - None of the ten gets an orb description except the Jams that kill
   them.
 - A draft chapter may shorten any of them to a single line as long
@@ -98,7 +95,6 @@ lands. Same end as Beatrice, same overridden bond, and hates it.
   reason ch6 exists.
 - Zhong Pei's outlet is the voice, never the body. Keep him pretty
   and unhurried and let the coup read as housekeeping.
-- Beatrice and Calico are the only two who ever command infected
-  and the command must be shown once, briefly, in ch16.
+- Beatrice and Calico are the only two who minors who ever command infected and the command must be shown once, briefly, in ch16.
 - Guo Ting's death is off-page. Mo Li's revenge has to arrive
   without a body to look at.

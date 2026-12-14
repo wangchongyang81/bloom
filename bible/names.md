@@ -11,28 +11,30 @@ only from Xiao He, who is the only one who does it.
 ## People
 canonical | CJK | permitted short forms | first use
 
-Cheng Yu      | 程宇     | Yu (Yi Ran, only when dark); Big Brain (Ah Rou, ch19-22) | ch1
-Yi Ran        | 肖依然   | Ran (Cheng Yu, only when calm)                           | ch1
-Jia Bao       | 文嘉宝   | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/ch max)          | ch1
-Lian Hua      | 莲华     | —                                                        | ch5
-Mo Li         | 茉莉     | —                                                        | ch5
-Alice         | 林爱丽丝 | — (host ID, ch15 once)                                   | ch15
-Xiao He       | 肖和     | —                                                        | ch30
-Xiao Yi Xing  | 肖亦星   | Xing (Yi Ran, ch36 only, once)                           | ch14 (name) / ch15 (speaker)
-Ah Feng       | 阿峰     | ge (Ah Rou only)                                         | ch17
-Ah Rou        | 阿柔     | —                                                        | ch17
-Caesar        | 凯撒     | —                                                        | ch21
-Baelor        | 贝勒     | — (once, ch21)                                           | ch21
-Cerebus       | 刻耳柏   | —                                                        | ch16 (first) / ch20 (body)
-STYX          | 斯堤克斯 | — (a filename until ch15)                                | ch14
-OM            | 奥姆     | "the organisation" in dialogue only                      | ch15 (as org) / ch40 (named)
-Xu Fu         | 徐福     | —                                                        | ch29
-Cheng Zhu     | 程祖     | —                                                        | ch38
-Cheng Han     | 程翰     | —                                                        | ch38
-Bai He        | 白荷     | —                                                        | ch24
-Lian Wu       | 莲梧     | —                                                        | ch24
+Cheng Yu      | 程宇   | Yu (Yi Ran, dark); Big Brain (Ah Rou, to 13) | ch1
+Yi Ran        | 肖依然 | Ran (Cheng Yu, calm)                     | ch1
+Jia Bao       | 文嘉宝 | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/cap) | ch1
+Lian Hua      | 莲华   | —                                        | ch5
+Mo Li         | 茉莉   | —                                        | ch5
+Alice         | 林爱丽丝 | — (host ID once, ch16)                    | ch16
+Xiao He       | 肖和     | —                                        | ch30
+Xiao Yi Xing  | 肖亦星   | Xing (Yi Ran only, once, Arc 24)         | ch14
+Ah Feng       | 阿峰     | ge (Ah Rou only)                         | ch17
+Ah Rou        | 阿柔     | —                                        | ch17
+Caesar        | 凯撒     | —                                        | ch21
+Baelor        | 贝勒     | — (once, ch21)                           | ch21
+Cerebus       | 刻耳柏 | —                                        | ch20
+STYX          | 斯堤克斯 | —                                      | ch14 / ch15
+OM            | 奥姆     | the organisation (dialogue only)         | ch15 / ch40
+Xu Fu         | 徐福   | —                                        | ch29
+Cheng Zhu     | 程祖     | —                                        | ch38
+Cheng Han     | 程翰     | —                                        | ch38
+Bai He        | 白荷     | —                                        | ch24
+Qiu Lan       | 邱兰     | —                                        | ch38
+Lian Wu       | 莲梧     | —                                        | ch24
 
-## Minor cast (all dead by ch22)
+
+## Minor cast (all dead by ch22 except Xu Fu, a living host)
 canonical | CJK | first use
 Su Min    | 苏敏 | ch2   (the Arc 1 saboteur)
 Wei Dong  | 魏东 | ch3   (Arc 2 mutineer)
@@ -46,7 +48,7 @@ Beatrice  | 比阿特丽斯 | ch16
 Calico    | 卡利可 | ch16
 
 ## Places and factions
-Hangzhou | 杭州 | Ningbo | 宁波 | Shanghai | 上海 | Yunnan | 云南 | Kun Lun | 昆仑
+Ningbo | 宁波 | Shanghai | 上海 | Yunnan | 云南 | Kun Lun | 昆仑 | Hangzhou | 杭州
 
 University city is NINGBO (`_facts.md` R3). Hangzhou stays legal
 but is not the campus.
@@ -56,8 +58,6 @@ The Bund | 外滩号 | Solaris | 索拉里斯 | OM | 奥姆组织
 Yiran, Yi-Ran, ChengYu, Cheng-Yu, JiaBao, LianHua, Moli, Mo-Li,
 AhFeng, AhRou, Ba-elor, Cerebrus, Cerberus, Styx (lowercase),
 Original (as a name), Omega, SecretOrg, 依兰, 亦燃, Ning.
-
-`Alice Lin` stands as written. `Alice` alone never does.
 
 ## Form rules
 1. No titles in narrative. "the doctor" is dialogue only.
@@ -69,8 +69,7 @@ Original (as a name), Omega, SecretOrg, 依兰, 亦燃, Ning.
 6. Lian Hua's "sweet" is capped at two per chapter and never in
    front of her mother.
 7. No character is named before their first-use column.
-8. OM is "the organisation" in dialogue from ch9 and is not named
-   until ch40.
+8. OM is "the organisation" in dialogue from ch15 and is not named until ch40.
 9. STYX is a filename string until ch15. In ch14 it is bare
    `STYX` with no article and no title case change.
 

@@ -18,7 +18,7 @@ flat with no variance — 1,200 every chapter, no chapter below.
 
     floor    >6%      min 9.00%  (ch40, 270)      PASS
     ceiling  <40%     max 39.67% (ch12, 1,190)    PASS
-    band 20-40        40/40                       PASS
+    band 6-40        40/40                       PASS
     dlg >= 1,200      40/40                       PASS
 
 ## Ratchet
@@ -114,7 +114,7 @@ ending.
     assert min(sex) == 270 and argmin == 40
 
 ## Notes
-- The map's break table listed flat pairs at Arc10/11, Arc16/17,
+- The map's break table listed decreases at Arc10/11, Arc16/17,
   Arc22/23 and Arc23/24 and called it eight rows. There are eight
   real decreases and they are the eight above.
 - `36-37` is a genuine rise (840 → 870) and needs no declaration.

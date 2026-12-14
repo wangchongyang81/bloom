@@ -990,8 +990,7 @@ clasp.
 
 ### CORRECTIONS LOG
 - Glasses are Yi Ran's and Lian Hua's by inheritance. Knees grey to
-  the shin are Lian Hua's. Lian Hua's signature marks are the chipped
-  incisor, the freckles and the ring band. Do not move these.
+  the shin are Lian Hua's. Lian Hua's signature marks are the mole under the left eye, the grey shins and the ring band. The chipped incisor and the freckles are Mo Li's. Do not move these.
 
   ### relationship stubs
 - YI RAN: the daughter, then the Eve candidate, and the order of
@@ -1139,8 +1138,7 @@ he throws the head back and it is the only big movement he makes.
 ### CORRECTIONS LOG 2
 Profile carries Lian Hua at 18-20. Clamp her to 20 if a scene needs
 her at the University with an underclassman feel; otherwise 21
-stands. Her three distinguishing marks are the chipped incisor, the
-freckles, and the ring band. The mole under the left eye is hers.
+stands. The mole under the left eye is hers.
 The grey shins are hers. Glasses are Yi Ran's and Lian Hua's by
 inheritance and both wear them.
 
@@ -1543,7 +1541,7 @@ are adjuncts, not minors, and go down in ch16.
 34 Arc23 | 35-36 Arc24 | 37 Arc25 | 38-39 Arc26 | 40 Arc27
 Corrections to §17 first-use column, which was wrong:
 STYX ch14 (as file name) / ch15 (as speaker). OM "the organisation"
-ch15 / named ch40. Cerebus ch16 first, body ch20. Alice ch15.
+ch15. Cerebus ch20. Alice ch16.
 Tan Wei ch7. Xiao He ch30. Xiao Yi Xing ch14. Ah Feng and Ah Rou
 ch17. Caesar and Baelor ch21. Cheng Zhu and Cheng Han ch38.
 Bai He and Lian Wu ch24. Qiu Lan ch38. Big Brain ch19-22.

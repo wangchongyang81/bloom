@@ -22,8 +22,7 @@ ends with the building failing and nobody able to say why.
 Day 3. The hall is down to a count that will not stretch. Mo Li comes
 over from the library as a quartermaster to price their water, reads
 the figure out, and it says library. Wei Dong runs the mutiny on the
-strength of it, takes four, and goes first. Su Min leaves alone at
-dawn ahead of them and is not seen again. Kang Rui opens his shin on
+strength of it, takes four, and goes first. Su Min leaves alone at dawn ahead of them and is found dead in the library two days later. Kang Rui opens his shin on
 a bolt in the service lane and stays a limp. Cheng Yu stays because
 the count also said the hall holds until morning, and because he is
 not the kind who goes first. Wei Dong is back at midnight, defeated,
@@ -36,8 +35,7 @@ service lane alone and sees Yi Ran through the library glass and
 cannot get to her until the next morning. The library is the
 swingers, and Mo Li and Lian Hua run it, and Du Lan is outclassed
 inside ten minutes and quietly stops counting. Su Min got here at
-dawn and is already dead. Cheng Yu finds Yi Ran and is nine chapters
-catching up to what the finding meant. Shen Bo, stage four, dies in
+dawn and is already dead. Cheng Yu finds Yi Ran and spends the rest of the book catching up to what the finding meant. Shen Bo, stage four, dies in
 his sleep and sits up twenty minutes later, and Cheng Yu kills him
 with the janitor's hammer and three blows, the third in the skull. The
 arc ends with the Student Leadership scout in the doorway.

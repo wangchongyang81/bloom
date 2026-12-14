@@ -10,7 +10,7 @@ a stolen multimeter.
 Calls Cheng Yu "Big Brain" from ch19. Uses "ge" for her brother and
 nobody else does.
 
-Infected off the page at the end of ch22. Does not die. Her laugh
+Infected off the page at the end of ch22 and dies there. Her laugh
 outlives her.
 
 ## bio-data
@@ -107,9 +107,7 @@ floor and the blankets, for an hour, before anyone gets near her, and
 it is the most she has ever spoken in one night.
 
 ## orb state
-Grey only, whole book. — the first golden read on the page in the book
-after Yi Ran's own. That is how the group knows the Bund is carrying
-the same variant that was put into Yi Ran in ch9.
+Grey only, whole book.
 
 ## notes on writing her
 - She is a curious kid and not a rival. The rivalry is real but her

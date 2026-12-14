@@ -10,8 +10,7 @@ trigger, a knurled selector at the stop with four detents, and a
 lug at the base for a lanyard that is not fitted. The core is a ring
 of six ceramic discs and it gets hot enough on a run to blister a
 hand that holds it wrong. It is loud — a rising whine that crosses
-into a ring the ear feels rather than hears — and it lays a flat
-zone wherever it points. The group calls it the receptor.
+into a ring the ear feels rather than hears — and it delivers the frequency wherever it points. The group calls it the receptor.
 
 Custodian: ALICE. From acquisition to destruction and no one else,
 with two exceptions, both forced, both on the page.
@@ -114,7 +113,7 @@ chapter. Never a background inventory that nobody reads in.
 3. The hammer has three units and no continuity between them.
 4. The coin is dropped in every crisis and recovered in the same
    chapter.
-5. The ring band never leaves her hand and is never used.
+5. The ring band is not dropped and is not used; it is turned once and let go of in ch13, back on by ch15.
 6. Nothing is carried between arcs unless it is on this page.
 7. A draft that invents a prop adds it here before the next chapter.
 

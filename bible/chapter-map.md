@@ -69,9 +69,9 @@ ch  arc  pov        day   clock  moon      wc    sex   dlg   desc
 120,000 wc | 36,230 sex (30.19%) | 48,000 dlg (40.0%) | 35,770 desc
 
 ## Moon rule
-Waning is the default and covers 37 of 40 chapters. New moon is
+Waning is the default and covers 32 of 40 chapters. New moon is
 ch11 and stops everything. Full moon is ch12 and drives everything.
-"Decaying" is the three chapters after a full moon and is slightly
+"Decaying" is the four chapters after a full moon and is slightly
 above waning, not below — see `bible/ledger.md`.
 
 ## Ratchet breaks (declared, 8, all decreases, each spent once)
@@ -88,7 +88,7 @@ Every other pair is up or flat. Flat pairs are legal without
 declaration. Arc 24 carries two declared rows (34-35 down, 35-36
 flat) and is the only arc with more than one.
 
-Two decreases inside Arc 24 are both declared. Arc 24 is the only
+The one decrease inside Arc 24 (34-35) is declared; 35-36 is flat. Arc 24 is the only
 arc carrying more than one break.
 
 ## Sobriety chapters
