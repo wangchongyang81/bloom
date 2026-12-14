@@ -1,7 +1,7 @@
 # Ah Feng — 阿峰
 
 Leader of the port crowd, the Lunatics' head by body count and
-nothing else. 27. Stoic to the point of rudeness, curt, and with an
+nothing else. 31. Stoic to the point of rudeness, curt, and with an
 economy of movement that reads as a threat before it reads as a
 style. Says four words where a sentence would do and the four words
 are usually the right four.
@@ -28,6 +28,8 @@ a rope burn across both palms healed into pale bands, three knuckles
 in the right hand that do not bend all the way.
 
 ## body and face
+
+### nude anchor
 Lean and layered and hard everywhere. A flat chest with a brown
 ridged line of muscle down the middle and a sparse dark line of hair
 through it and another down to the navel. Nipples dark brown and
@@ -86,7 +88,7 @@ lets them know.
    other person works out what to do with it.
 
 ## relationship stubs
-- AH ROU: the whole of him. Ten years between them and she is the
+- AH ROU: the whole of him. Eleven years between them and she is the
   only person he will be patient with. The three executions in Arc
   11 were all for her. The maniacal laugh is hers and comes out of
   him.

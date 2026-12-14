@@ -7,16 +7,19 @@ happen.
 
 ## ch1 — day 1, 09:20, waning — 900/1200/900
 
-1. The hall, morning. Cheng Yu counting doors on the way back from a
-   lecture that did not finish. Phone out, the photograph of Yi Ran
-   open on it.
-2. The outbreak lands on the phone. He calls her. Voicemail. Says her
-   name into it and not much else.
-3. Solo, the photograph, 900. The leak written plainly. He apologises
-   to a picture.
-4. The corridor. Someone at the far end not moving right. He counts
-   the doors between himself and the stair and gets a number he does
-   not like.
+1. A lecture that does not finish. Cheng Yu's hands inside a gutted
+   laptop, the AI lecture droning, 09:20. He fixes a neighbour's
+   charging port with a nail file.
+2. Jia Bao beside him, pricing the projector, the chairs, the
+   lecturer's shoes. Told to shut up twice.
+3. Phone face-up: Yi Ran at a birthday, caught mid-laugh. Jia Bao
+   sees it, Cheng Yu turns it over.
+4. Third row, a girl goes ahegao. Two beats of nobody reacting, then
+   laughter. She mounts the boy beside her. Then he goes. Then five
+   more. Then the lecturer.
+5. The room filling from the front, the smell arriving, the aisles
+   blocked, the door not.
+6. Out by the back with Jia Bao and six others. Door shut on it.
 
 ## ch2 — day 1, 14:40, waning — 900/1200/900
 

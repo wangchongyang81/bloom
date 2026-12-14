@@ -39,6 +39,6 @@ inside ten minutes and quietly stops counting. Su Min got here at
 dawn and is already dead. Cheng Yu finds Yi Ran and is eight chapters
 catching up to what the finding meant. Shen Bo, stage four, dies in
 his sleep and sits up twenty minutes later, and Cheng Yu kills him
-with a borrowed hammer and three blows, the third in the skull. The
+with the janitor's hammer and three blows, the third in the skull. The
 arc ends with the Student Leadership scout in the doorway.
 EOF

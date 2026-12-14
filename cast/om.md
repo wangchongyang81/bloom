@@ -1,7 +1,7 @@
 # OM — O and M
 
 Two entities in one body, 5,000 years, and the body is dying under
-them. O is the original human, alive since the Qin and kept alive by
+them. O is the original human, alive for five thousand years and kept alive by
 M, an alien parasitic AI that folded its whole race down to a
 binary and rode a string into the first compatible host on Earth.
 They are bonded at the genetic and the spiritual level and the
@@ -16,13 +16,13 @@ Neither half ever says its own letters aloud in the book.
 
 ## bio-data
 The body is O's and the body is 5,000 years old and it shows.
-Tall, 178, and pared back to the frame — no fat anywhere, the skin
+Tall, 172, and pared back to the frame — no fat anywhere, the skin
 gone brown and thin and shiny over the brow and the backs of the
 hands like worked leather. Black hair, still black, worn long and
 straight to the shoulder blades and never cut. Long narrow skull.
 The eyes are the tell and the only thing about him that has never
 changed across the whole of recorded history: AMBER, both of them,
-flat and pale as a struck flint, with no white worth the name and
+flat and pale as a struck flint, faintly luminous, with no white worth the name and
 no ring to the iris. They have been the same amber since the first
 tent and every reference to him across five thousand years begins
 with them.
@@ -32,6 +32,8 @@ spine where the bond went in, pale and ropy and three fingers wide.
 The palms are flat and unscarred and have never done work.
 
 ## body and face
+
+### nude anchor
 Thin to the bone. Ribs in a cage, the sternum a hard ridge, the
 belly concave with the old muscle still on it under the skin.
 Nipples flat and brown and drawn. Pubic hair black and grown long
@@ -60,8 +62,7 @@ with the vowels of an older century still in the ends of the words.
 Says "yes" as "aye" and "you" as "thee" and never modernises.
 
 Then M speaks and M does not use the throat. M uses the MOUTH and
-the HAND: the jaw drops open and the hand comes up with all five
-fingers spread and the voice changes to something lower and thinner
+the HAND: the jaw drops open and the hand comes up with all four fingers spread and the voice changes to something lower and thinner
 and with the mouth held wide while it does, and the jaw closes on
 the last word. Four times in the ch29 sequence and twice in ch40.
 It is the single most unnerving thing in the book.

@@ -9,7 +9,7 @@ He is the POV because he does not understand, and the book is the
 running of that out.
 
 ## bio-data
-174 and thin in the way of a boy who stopped being fed properly and
+178 and thin in the way of a boy who stopped being fed properly and
 has not noticed. Shoulders narrow and already rounding forward, a
 soft gut he sucks in when he remembers, and he remembers in front
 of Yi Ran. Warm olive, patchy — dark to the wrist and the neck, pale
@@ -27,6 +27,8 @@ years old, from devices. A vaccine scar high on the left arm. A
 white line on the right shin from a billhook at nine.
 
 ## body and face
+
+### nude anchor
 Flat pale chest, a thin fan of hair under the collarbone and a line
 down to the navel and nothing else on him. Nipples small and pink-
 brown and he is embarrassed by how hard they get. Belly soft and
@@ -115,7 +117,7 @@ something solid in preference to a chair.
 - AH ROU: a stranger's appetite on him and a trade made without
   him and no idea what to do about the second woman.
 - XIAO HE: assessed by him, quickly and coldly, and found underfed.
-- HIS PARENTS: Cheng Han and Bai He. From the village. Frightened
+- HIS PARENTS: Cheng Han and Qiu Lan. From the village. Frightened
   of the phone because he thinks he is the reason the sky is
   broken, and they are fine with him in a way the city is not.
 

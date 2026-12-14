@@ -27,6 +27,8 @@ does not move when it speaks. The voice comes out of the chest
 grille and not the head and the mismatch is the thing to write.
 
 ## body and face
+
+### nude anchor
 In the archive image: a chest with ribs showing, a soft belly, hair
 grey-flecked through the middle. Cock thin and pale and circumcised.
 Hands always with the nails down to the quick from a lifetime of

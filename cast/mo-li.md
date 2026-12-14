@@ -1,12 +1,11 @@
 # Mo Li — 茉莉
 
-Ex-swinger, quartermaster, the one who writes everything down. 24,
-fourth year, industrial engineering. Solid, plain-spoken, and slow
+Ex-swinger, quartermaster, the one who writes everything down. 22, fourth year, industrial engineering. Solid, plain-spoken, and slow
 until she is not — the only person in the group whose anger is
 faster than her thinking. Leads with a load sheet and a pencil and
 settles every argument with a figure nobody can beat.
 
-Dies in ch20. Kills Zhong Pei with a stanchion base at her own
+Dies in ch10. Kills Zhong Pei with a stanchion base at her own
 climax and gives her own name up for it.
 
 ## bio-data
@@ -25,6 +24,8 @@ from a hedge at fifteen, and she tells people they are a
 vaccination record and they believe her.
 
 ## body and face
+
+### nude anchor
 Thick heavy breasts that sit low on the ribs and swing when she
 turns. Nipples deep red-brown, crinkled, and they look sucked even
 when they have not been, areolae large and rough. Slack belly with
@@ -91,7 +92,7 @@ what makes the crack frightening.
 - GUO TING: the real one, and not discreet. Sat in his lap in the
   open in ch8 with eleven people pretending to work. Ten years
   older, tired, kind, and she had never done it in a room before
-  and did it for him. Says his name into Zhong Pei's face in ch20.
+  and did it for him. Says his name into Zhong Pei's face in ch10.
 - LIAN HUA: the old lover, before the outbreak, before the group.
   Works with her without a word and trusts her timings.
 - CHENG YU: backs him at ch3 and is the first to make the count his
@@ -110,7 +111,7 @@ is the injury, not the appetite.
 Grey, whole book, read and never remarked on.
 
 ## notes on writing her
-- She is the group's most competent member and dies in ch20
+- She is the group's most competent member and dies in ch10
   because competence is not a plan.
 - The quartermaster role is load sheets, water counts, tab boards,
   warehouse swaps and the satchel at the hip (see
@@ -119,6 +120,6 @@ Grey, whole book, read and never remarked on.
   body. The body arrives as a surprise under the loading sheets and
   the group sees it late.
 - The revenge is set up in ch8 (Guo Ting in the open) and ch9 (his
-  ending) and pays out in ch20. Do not speed it up.
+  ending) and pays out in ch10. Do not speed it up.
 - She is not tragic in her own scenes. She is busy. The tragedy is
   the group's after the doorway.

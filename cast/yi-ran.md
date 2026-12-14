@@ -6,7 +6,7 @@ people as symptoms first and as people second and has to be taught
 out of it. Desire arrives as a problem to be described out loud and
 then solved.
 
-Age 18. Medical, third year, top of the cohort. Full name is hers
+Age 18. Medical, second year, top of the cohort. Full name is hers
 and used once, cold, when Xiao He asks for it.
 
 ## bio-data
@@ -25,7 +25,9 @@ divot at its centre, from Arc 9. Her left nostril bleeds after every
 emission, and by ch27 she carries a wipe in her cuff.
 
 ## body and face
-166 cm, thin to the wrist bones, and dressed in other people's
+
+### nude anchor
+168 cm, thin to the wrist bones, and dressed in other people's
 clothes. Narrow shoulders, a long neck, collar bones that stand out
 without effort. Breasts small and slack and wide-set, nipples long
 and thin and dark and always hard because of the cold, areolae
@@ -123,9 +125,7 @@ bothering with the ceremony and simply puts his hand where she wants
 it and says the number.
 
 ## orb state
-Grey, blue and golden by day 124. Grey, blue, golden and white by
-ch32. Holds gold and white like Lian Hua's coin is held — as
-workable stock, held up to the light.
+Grey, blue and golden by day 124. Sheds all of them at Arc 24 and carries a white chest light after. Holds gold like Lian Hua's coin is held — as workable stock, held up to the light.
 
 ## notes on writing her
 - The mole touch is the tell and it belongs to the withhold in

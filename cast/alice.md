@@ -1,6 +1,6 @@
 # Alice — 林爱丽丝 / Lin Ailisi
 
-Memphis. Host: a fourth-year pathology student, 22, recruited into
+Memphis. Host: a fourth-year pathology student, 29, recruited into
 Solaris research at the facility and bonded before the outbreak.
 Performs calm because calm is the only register she trusts, and the
 performance is so good that the group forgets it is one. Decides
@@ -27,6 +27,8 @@ She is not warm. The book should like her anyway and not once be
 told to.
 
 ## body and face
+
+### nude anchor
 Small high breasts set wide apart, nipples pale rose and small and
 flat until they are not, areolae pale and smooth with no texture.
 Flat muscular stomach with the obliques visible and a line either

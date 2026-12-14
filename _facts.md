@@ -483,7 +483,7 @@ until it is nearly too late.
 21. Female. B. Shanghai, 2005, only child. Parents Lian Wu and Bai He,
 techno-horticulturists, high-tech urban farming, roof and warehouse
 grow-rooms, rowhouse off the suburbs. Grew up with her hands in wet
-medium, grafting, propagating. Third-year botany-adjacent, Ningbo.
+medium, grafting, propagating. Third-year genetics, Ningbo.
 Swingers group by her own choice from 19, not by accident: she picked
 it, liked it, and is unembarrassed. Persuasive before she is clever —
 talks people down stairs, into beds, off ledges. Was the one in the
@@ -611,8 +611,7 @@ trigger, and that is the whole of her power.
 ### bio-data
 22. Female. B. Hangzhou, 2004. Parents run a mid-size freight
 forwarding office; she has been in warehouses since she could walk and
-can read a loading sheet at a glance. Fourth-year, logistics and
-supply-chain adjacent, Ningbo. Swingers group, joined at 20 through a
+can read a loading sheet at a glance. Fourth-year, industrial engineering, Ningbo. Swingers group, joined at 20 through a
 partner who turned out to be a mistake, stayed for the people. Loud,
 generous, quick-tempered, shops with her hands. Unofficial quartermaster
 from Arc 2 and the reason the group eats. In love with the ex-President
@@ -622,27 +621,31 @@ of it. Her death is the group's first proper grief and Lian Hua's is
 public.
 
 ### body and face
-163 cm. Round and compact, dense through the hips and the upper arms,
-no waist to speak of. Skin warm olive, glossy on the shoulders, a
-darker patch at the nape from a childhood burn that never evened out.
-Hair black, thick, cut blunt at the jaw and pushed behind the ears —
-it swings when she turns. Face round, cheeks full, mouth small and
-wide-lipped with a cupid's bow, eyes black and slightly upturned.
-Dimple in the right cheek only. Strong short hands, a bitten thumbnail.
-Two piercings in the left earlobe, one empty. Smiles with the whole
-face, a half second before it is earned.
+163 cm. Round and compact, dense through the hips and the upper arms, no
+waist to speak of and no wanting one. Warm olive, glossy on the shoulders
+and the backs of the hands. Black hair blunt at the jaw and behind the
+ears. Round face, full cheeks, small wide mouth with a cupid's bow that
+makes the whole face read as amused even when it is not. Black upturned
+eyes. Dimple in the RIGHT cheek only, and it only shows when she means it.
+Mole under the LEFT eye, small. Wire glasses, the same middle-finger push
+as Yi Ran and inherited from the same department, and she is the older and
+wears them better. Knees grey to the shin. Two piercings in the left
+earlobe and the third hole empty. Marks: coin-of-pale burn at the NAPE,
+from a pan at eight. Bitten thumbnail on the right hand, always the same
+one, and she keeps it bitten.
 
 ### nude anchor
-Heavy full breasts set wide on a broad ribcage, low, the undersides
-touching the ribs when she leans. Areolae wide and dark with a rough
-pebbled edge, nipples thick and blunt and quick. Soft belly with a
-crease at the waist, rolls when she sits. Pubic hair black and dense
-and cut down short with scissors, ragged. Outer labia full and padded,
-inner lips small and hidden; slick is sparse and clear and she gets
-wet late and then all at once. Clit small, buried, and she needs a
-hand flattened over the whole mound to get anywhere. Buttocks heavy.
-The childhood burn shows as a coin of pale shine on the right shoulder
-blade.
+Heavy, low, full breasts that sit on the ribs and swing late on the
+turn. Areolae wide and pebbled and darker than the breast, nipples thick
+and quick. Soft belly with a crease where the waist should be and it is
+the part of her she handles most — a flat palm there when she is
+thinking. Pubic hair black, dense, cut short and ragged with scissors.
+Outer labia padded and full and the inner lips hidden inside them. Clit
+small and buried and she needs a flat hand over the whole mound before
+anything pointed will do. Buttocks heavy and wide and she moves from
+them. Slick sparse and clear and it comes late, and then all at once and
+generously, and she is the wettest of the four and the slowest to
+start.
 
 ### smell
 Warehouse dust, cardboard, diesel from the loading yards, and a
@@ -792,10 +795,6 @@ a thing standing in a wind.
 5. Never describes the host's body as "mine". Says "the body"
    until Arc 13, "my" from Arc 14 on.
 6. Never blinks during a sentence that matters. Blinks after.
-
-### ORB STATE
-Grey and blue, whole book, until Arc 24 death — then blue chest
-light only, no body, no orbs.
 
 ### relationship stubs
 - XIAO YI XING / STYX: loved him for four years while reporting on
@@ -1396,7 +1395,7 @@ Grey only.
 ## §16 CAST — O / OM (dyad antagonist, endgame) — 1/3
 
 ### bio-data
-The dyad is older than the body and the body is five thousand years old. Male. The body was a man of the Yellow River basin and has not been a man for a long time; "O" is the syllable the network kept, and the rest of the name went with the first tongue. The dyad has worn hosts the way a hand wears a glove and burned out every one. Xu Fu was a host — alchemist, physician, astronomer, engineer, under Qin Shi Huang and gone before the man could have him killed. Xu Fu walked south-west with Cheng Zhu and the classmates and did not stop working. Cheng Zhu was the disciple, and the clan is his. The current body is a corpse out of the Yellow River basin that the dyad took and has not finished. Bonded M before the network kept a record, and neither of them corrects it. The dyad
+The dyad is older than the body and the body is five thousand years old. Male. The body was a man of the Yellow River basin and has not been a man for a long time; "O" is the syllable the network kept, and the rest of the name went with the first tongue. The dyad has worn hosts the way a hand wears a glove and burned out every one. Xu Fu was a host — alchemist, physician, astronomer, engineer, under Qin Shi Huang and gone before the man could have him killed. Xu Fu walked south-west with Cheng Zhu and the classmates and did not stop working. Cheng Zhu was the disciple, and the clan is his. The current body is a corpse out of the Yellow River basin, five thousand years taken and not finished. Bonded M before the network kept a record, and neither of them corrects it. The dyad
 speaks as one voice and the voice is flat and old and courteous and
 does not stop. Says "we" and means it. Has spent the whole span
 arranging the world's small wars and small mercies so the species
@@ -1489,8 +1488,7 @@ sinks, an inch at a time, and the arms come down with it.
 4. Never names the Survivors by given name. Names Cheng Yu's clan
    and the pod, and that is all.
 5. Never says "please" or "sorry". "We thank you" instead.
-6. Never speaks in the presence of M alone; it is one voice or
-   nothing.
+6. Never two voices at once; the mouth and the hand are the one voice's grammar.
 
 ## §16 O / OM — 3/3
 
@@ -1499,7 +1497,7 @@ sinks, an inch at a time, and the arms come down with it.
   Everything that reads as mercy in him is M and everything that
   reads as arithmetic is him, and neither of them will say which is
   which. When the body fails, the dying is M's.
-- - CHENG ZHU: the disciple, and the founder of the Cheng clan. The other road, kept open for two thousand years by a family that did not know what it was keeping. Says of him "the clan kept the other road open" without rancour. It is the longest courtesy in the book.
+- CHENG ZHU: the disciple, and the founder of the Cheng clan. The other road, kept open for two thousand years by a family that did not know what it was keeping. Says of him "the clan kept the other road open" without rancour. It is the longest courtesy in the book.
 - XIAO HE: Guardian, staff, trusted, expendable. Does not name him
   in Arc 27.
 - CEREBUS and BAELOR: symbiotes of M's lineage, both lost, counted
@@ -1567,31 +1565,33 @@ Yi Ran        | 肖依然 | Ran (Cheng Yu, calm)                     | ch1
 Jia Bao       | 文嘉宝 | Yu-ge (of Cheng Yu); sweet (Lian Hua, 2/cap) | ch2
 Lian Hua      | 莲华   | —                                        | ch5
 Mo Li         | 茉莉   | —                                        | ch5
-Alice         | 林爱丽丝 | — (host ID once, Arc 9)                 | ch8
-Xiao He       | 肖和   | —                                        | ch26
-Xiao Yi Xing  | 肖亦星 | Xing (Yi Ran only, once, Arc 24)         | ch3 mention / ch34 on
-Ah Feng       | 阿峰   | ge (Ah Rou only)                         | ch21
-Ah Rou        | 阿柔   | —                                        | ch21
-Caesar        | 凯撒   | —                                        | ch24
-Baelor        | 贝勒   | — (once, Arc 12)                          | ch24
+Alice         | 林爱丽丝 | — (host ID once, ch16)                    | ch16
+Xiao He       | 肖和     | —                                        | ch30
+Xiao Yi Xing  | 肖亦星   | Xing (Yi Ran only, once, Arc 24)         | ch14
+Ah Feng       | 阿峰     | ge (Ah Rou only)                         | ch17
+Ah Rou        | 阿柔     | —                                        | ch17
+Caesar        | 凯撒     | —                                        | ch21
+Baelor        | 贝勒     | — (once, ch21)                           | ch21
 Cerebus       | 刻耳柏 | —                                        | ch20
-STYX          | 斯堤克斯 | —                                      | ch19
-OM            | 奥姆   | the organisation (dialogue only)         | ch19 mention / ch27
+STYX          | 斯堤克斯 | —                                      | ch14 / ch15
+OM            | 奥姆     | the organisation (dialogue only)         | ch15 / ch40
 Xu Fu         | 徐福   | —                                        | ch29
-Cheng Zhu     | 程祖   | —                                        | ch30
-Cheng Han     | 程翰   | —                                        | ch30
-Bai He        | 白荷   | —                                        | ch15
-Lian Wu       | 莲梧   | —                                        | ch15
+Cheng Zhu     | 程祖     | —                                        | ch38
+Cheng Han     | 程翰     | —                                        | ch38
+Bai He        | 白荷     | —                                        | ch24
+Lian Wu       | 莲梧     | —                                        | ch24
+Qiu Lan       | 邱兰     | —                                        | ch38
 
 ## PATCH §17b — MINOR NAMES (needed; complete)
 Su Min    | 苏敏   | third year, the Arc 1 saboteur
 Wei Dong  | 魏东   | second year, Su Min's friend, Arc 2 mutineer
 Du Lan    | 杜兰   | first year, keeps the water count
 Kang Rui  | 康睿   | fourth year, the one who can drive
-All four are named survivors of the lecture theatre. Su Min and Wei
-Dong are written out at the end of Arc 2. Du Lan and Kang Rui are
+All eight are named survivors of the lecture theatre. Su Min is
+written out at the end of Arc 2. Wei Dong, Du Lan and Kang Rui are
 written out at the end of Arc 3 when the swingers absorb the group.
-No minor survives past Ch 11.
+No minor survives past Ch 4. Beatrice and Calico are adjuncts, not
+minors, and go down in ch16.
 
 ## PATCH §17c — CHAPTER MAP (locked, authoritative)
 1-2 Arc1 | 3 Arc2 | 4-6 Arc3 | 7 Arc4 | 8 Arc5 | 9-10 Arc6 |
@@ -1601,7 +1601,10 @@ No minor survives past Ch 11.
 34 Arc23 | 35-36 Arc24 | 37 Arc25 | 38-39 Arc26 | 40 Arc27
 Corrections to §17 first-use column, which was wrong:
 STYX ch14 (as file name) / ch15 (as speaker). OM "the organisation"
-ch09 / named ch40. Cerebus ch16 first, body ch20.
+ch15 / named ch40. Cerebus ch16 first, body ch20. Alice ch16.
+Tan Wei ch7. Xiao He ch30. Xiao Yi Xing ch14. Ah Feng and Ah Rou
+ch17. Caesar and Baelor ch21. Cheng Zhu and Cheng Han ch38.
+Bai He and Lian Wu ch24. Qiu Lan ch38. Big Brain ch19-22.
 
 ## PATCH §17d — NAMES
 Shen Bo   | 沈博 | swinging-group member, stage 4 liver cancer
@@ -1616,7 +1619,7 @@ The Bund | 外滩号 | Solaris | 索拉里斯 | OM | 奥姆组织
 ### FORBIDDEN STRINGS (any of these fails the chapter)
 Yiran, Yi-Ran, ChengYu, Cheng-Yu, JiaBao, LianHua, Moli, Mo-Li,
 AhFeng, AhRou, Ba-elor, Cerebrus, Cerberus, Styx (lowercase),
-Original (as a name), Omega, SecretOrg, 依兰, 亦燃.
+Original (as a name), Omega, SecretOrg, 依兰, 亦燃, Ning.
 Alice Lin stands. Alice alone never does.
 
 ### FORM RULES

@@ -1,6 +1,6 @@
 # Ah Rou — 阿柔
 
-Ah Feng's younger sister, ten years behind him, 18 by nine days and
+Ah Feng's younger sister, eleven years behind him, 20 by nine days and
 loud about it. Lives in the Port Master's quarters and goes wherever
 she likes and nobody stops her because of what her brother will do.
 Curious to the bone — asks what a thing does before she asks what it
@@ -28,6 +28,8 @@ dent, and a rope callus along both palms that will be a scar by
 twenty.
 
 ## body and face
+
+### nude anchor
 Small tight breasts, high, wider apart than the chest needs, nipples
 pale brown and short and very hard. Ribs showing under them. Narrow
 flat stomach with the oblique cut in from the ladder climbing, and
@@ -81,7 +83,7 @@ Walks a pace ahead of any adult she is with.
 6. Never knocks. Opens doors.
 
 ## relationship stubs
-- AH FENG: her whole sky. Ten years and she is still the child and
+- AH FENG: her whole sky. Eleven years and she is still the child and
   he has killed three men over her and it sits on her like a coat
   that is too big. Disobeys him exactly once, in ch22, and it costs
   the ship.
@@ -122,7 +124,7 @@ the same variant that was put into Yi Ran in ch9.
 - The she in the quarters in ch21 under the pheromones must be
   written as her inventing it as she goes, badly and loudly, and
   never as technique.
-- She is 18 by nine days and mentions it, and Lian Hua mocks her for
+- She is 20 by nine days and mentions it, and Lian Hua mocks her for
   it, and it is the reason she is never a grey area.
 - Off the page and then back on it, laughing. Do not give her a
   fight and do not give her a death.

@@ -3,10 +3,10 @@
 Function-only. These carry one beat each and are written out. No
 arcs, no relationships beyond the listed one, no continuing props.
 
-All ten are dead by ch22. Ah Rou, Tan Wei, Kang Rui, Du Lan,
-Su Min, Wei Dong and Shen Bo in the run to ch22; Zhong Pei at ch20;
-Guo Ting at ch29 is the exception and is dead before the sequence
-starts.
+All eight are dead by ch22; Ah Rou is infected at ch22 and does not
+die. Tan Wei, Kang Rui, Du Lan, Su Min, Wei Dong and Shen Bo in the
+run to ch22; Zhong Pei at ch10; Guo Ting at ch9. Beatrice and Calico
+are adjuncts, not minors, and go down in ch16.
 
 ## Su Min — ch2, ch3
 22, third year, chemistry. Small, sharp, quick to speak first and
@@ -50,21 +50,20 @@ functionals, Jams. Wants sixteen names and gets them. Walks out mid
 sentence. He is the first SL face the Survivors meet and the
 shallowest.
 
-## Zhong Pei — ch8 to ch20
+## Zhong Pei — ch8 to ch10
 22, fourth year, law. SL vice-president, then President without a
 vote. Cheerful, tireless, remembers every name, and is the only
 person in the east block who does not sleep. Runs the whole coup in
 ch9 by working a fluid contact round the Executive Committee one at
 a time from a paper cup and a rag, patiently, explaining as he
-goes. Gentlest voice in a room he is destroying. Seduced and killed
-by Mo Li in ch20, and the stanchion takes it out of her.
+goes. Gentlest voice in a room he is destroying. Seduced and killed by Mo Li in ch10, and the stanchion takes it out of her.
 
 ## Xu Fu — ch29 only
 The Qin court alchemist. The host the dyad is in at the pass and not the
 current body. Walks south-west with Cheng Zhu and the classmates. One
 line, one frame, a face that is not the 1940s face. No orbs read.
 
-## Guo Ting — ch8, ch9, dead off-page into ch29
+## Guo Ting — ch8, ch9, dead off-page into ch10
 24, postgraduate, civil engineering. SL president. Tired the way an
 administrator is tired, glasses pushed up on his head, a rota under
 his hand. Sleeps at tables. Two nights with Mo Li in the open in
@@ -73,13 +72,13 @@ he is the one the others will follow, and thanks him for it. Mo Li
 says his name into Zhong Pei's face at her climax, and that is what
 his death is for.
 
-## Beatrice — ch16, ch17
+## Beatrice — ch16
 Memphis. Host: a tall first-year music student, dark, cropped, with
 a locum's patience. Senior of the pair. Her emission outranks
 Calico's inside her own scent. Goes down under the foursome and
 Alice's bond override. Body does not get up.
 
-## Calico — ch16, ch17
+## Calico — ch16
 Memphis. Host: a small third-year, patchwork bleached hair, a
 cheap choker. Proximity-dependent, weaker alone, mean about it —
 folds Jia Bao inside nine seconds and has the fly open before he

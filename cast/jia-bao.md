@@ -9,7 +9,7 @@ at the right things.
 Age 18. Same cohort, same lecture hall, Arc 1 onward.
 
 ## bio-data
-Lanky and unfinished. 178 cm, thin through the chest, shoulders
+Lanky and unfinished. 175 cm, thin through the chest, shoulders
 already too broad for his frame and elbows and knees still going in
 odd directions, hands and feet a size too big and always in
 somebody's way. Sun-burnt forearms and neck from a summer of
@@ -22,6 +22,8 @@ Spoiled and it shows in the body: soft hands, good shoes, an
 expensive watch he took off in ch2 and never put back on.
 
 ## body and face
+
+### nude anchor
 Brown from the sun and pale under the clothes, a farmer's tan from
 the tennis whites. Flat chest with a light scatter of hair under
 the collarbone and a proper line down the middle, nipples small and
