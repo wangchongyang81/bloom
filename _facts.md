@@ -1396,14 +1396,7 @@ Grey only.
 ## §16 CAST — O / OM (dyad antagonist, endgame) — 1/3
 
 ### bio-data
-The body is O's own and it is five thousand years old. Male. Born
-into the Yellow River basin and never named himself after it — "O" is
-the syllable the network kept, and the rest of the name went with the
-first tongue. Alchemist, physician, astronomer, engineer, under Qin
-Shi Huang and gone before the man could have him killed. Walked
-south-west with Cheng Zhu and the classmates and did not stop
-working. Bonded M in that first century, or earlier; the record on
-the network is not clear and neither of them corrects it. The dyad
+The dyad is older than the body and the body is five thousand years old. Male. The body was a man of the Yellow River basin and has not been a man for a long time; "O" is the syllable the network kept, and the rest of the name went with the first tongue. The dyad has worn hosts the way a hand wears a glove and burned out every one. Xu Fu was a host — alchemist, physician, astronomer, engineer, under Qin Shi Huang and gone before the man could have him killed. Xu Fu walked south-west with Cheng Zhu and the classmates and did not stop working. Cheng Zhu was the disciple, and the clan is his. The current body is a corpse out of the Yellow River basin that the dyad took and has not finished. Bonded M before the network kept a record, and neither of them corrects it. The dyad
 speaks as one voice and the voice is flat and old and courteous and
 does not stop. Says "we" and means it. Has spent the whole span
 arranging the world's small wars and small mercies so the species
@@ -1425,8 +1418,7 @@ are the thing — no whites left worth the name, the whole eye gone
 amber and slightly luminous, so the pupils sit in a disc of light.
 There are no eyelids; the amber has dried over and does not close.
 The hands are the only part kept clean: long, the nails grown into
-short spirals, the fingertips worn smooth by five thousand years of
-writing on things. A pale seam of light runs down the sternum,
+short spirals, the fingertips worn smooth by two thousand years of writing on things. A pale seam of light runs down the sternum,
 braided, and it moves slowly, forward and back, under the skin.
 
 ### nude anchor
@@ -1507,9 +1499,7 @@ sinks, an inch at a time, and the arms come down with it.
   Everything that reads as mercy in him is M and everything that
   reads as arithmetic is him, and neither of them will say which is
   which. When the body fails, the dying is M's.
-- CHENG ZHU: was the pupil, and the only living thing older than his
-  own plan. Says of him "the clan kept the other road open" without
-  rancour. It is the longest courtesy in the book.
+- - CHENG ZHU: the disciple, and the founder of the Cheng clan. The other road, kept open for two thousand years by a family that did not know what it was keeping. Says of him "the clan kept the other road open" without rancour. It is the longest courtesy in the book.
 - XIAO HE: Guardian, staff, trusted, expendable. Does not name him
   in Arc 27.
 - CEREBUS and BAELOR: symbiotes of M's lineage, both lost, counted
@@ -1587,6 +1577,7 @@ Baelor        | 贝勒   | — (once, Arc 12)                          | ch24
 Cerebus       | 刻耳柏 | —                                        | ch20
 STYX          | 斯堤克斯 | —                                      | ch19
 OM            | 奥姆   | the organisation (dialogue only)         | ch19 mention / ch27
+Xu Fu         | 徐福   | —                                        | ch29
 Cheng Zhu     | 程祖   | —                                        | ch30
 Cheng Han     | 程翰   | —                                        | ch30
 Bai He        | 白荷   | —                                        | ch15

@@ -59,6 +59,11 @@ a time from a paper cup and a rag, patiently, explaining as he
 goes. Gentlest voice in a room he is destroying. Seduced and killed
 by Mo Li in ch20, and the stanchion takes it out of her.
 
+## Xu Fu — ch29 only
+The Qin court alchemist. The host the dyad is in at the pass and not the
+current body. Walks south-west with Cheng Zhu and the classmates. One
+line, one frame, a face that is not the 1940s face. No orbs read.
+
 ## Guo Ting — ch8, ch9, dead off-page into ch29
 24, postgraduate, civil engineering. SL president. Tired the way an
 administrator is tired, glasses pushed up on his head, a rota under

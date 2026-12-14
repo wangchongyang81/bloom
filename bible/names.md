@@ -26,6 +26,7 @@ Baelor        | 贝勒     | — (once, ch21)                                   
 Cerebus       | 刻耳柏   | —                                                        | ch16 (first) / ch20 (body)
 STYX          | 斯堤克斯 | — (a filename until ch15)                                | ch14
 OM            | 奥姆     | "the organisation" in dialogue only                      | ch9 (as org) / ch40 (named)
+Xu Fu         | 徐福     | —                                                        | ch29
 Cheng Zhu     | 程祖     | —                                                        | ch38
 Cheng Han     | 程翰     | —                                                        | ch38
 Bai He        | 白荷     | —                                                        | ch24
