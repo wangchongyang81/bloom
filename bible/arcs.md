@@ -14,8 +14,8 @@ third year chemistry, who wants the building abandoned and cannot
 make the argument land, so she moves a bar and props a door and does
 it badly over two nights. Du Lan counts the water and hates it. Kang
 Rui can drive and says so once. Jia Bao arrives from the same lecture
-hall Cheng Yu left and is the only person who comes looking. The arc
-ends with the building failing and nobody able to say why.
+hall Cheng Yu left and is the only person who comes looking. The arc ends at night with the bar on the fire door moved and nobody
+able to say who moved it.
 
 ## Arc 2 — ch3 — the mutiny
 

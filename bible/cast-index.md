@@ -1,9 +1,10 @@
 # Cast index — minor
 
-Function-only. These carry one beat each and are written out. No
-arcs, no relationships beyond the listed one, no continuing props.
+Function-only. Each carries one function and is written out. No arcs,
+no relationships beyond the listed one, no continuing props.
 
-All eight are dead by ch22. Ah Rou is not one of the eight; she is infected at ch22 and dies there. Tan Wei, Kang Rui, Du Lan, Su Min, Wei Dong and Shen Bo in the
+All eight are dead by ch22. Ah Rou is not one of the eight; she is taken at L5 at ch22 and left
+standing on the deck. Tan Wei, Kang Rui, Du Lan, Su Min, Wei Dong and Shen Bo in the
 run to ch22; Zhong Pei at ch10; Guo Ting at ch9. Beatrice and Calico
 are adjuncts, not minors, and go down in ch16.
 
@@ -15,18 +16,18 @@ abandoned and cannot make the argument land. No apology when caught,
 which is the actual injury. Leaves for the library alone at dawn in
 ch3 and is not seen again. Grey orbs, never read.
 
-## Wei Dong — ch3, ch4
+## Wei Dong — ch3 to ch6
 21, second year, mechanical. Broad, loud, obstinate, holds a grudge
 with both hands. Runs the ch3 mutiny and takes four with him — goes
-first, does not argue. Comes back defeated at midnight and is sullen
-in the corner through ch4. Does not apologise. Dies off-page in the run to ch22.
+first, does not argue. Comes back defeated at midnight and is sullen in the corner through
+ch6, going with the swingers at the end of Arc 3. Does not apologise. Dies off-page in the run to ch22.
 
-## Du Lan — ch2, ch3, ch4, ch5
+## Du Lan — ch2 to ch6
 19, first year, statistics. Responsive rather than forceful. Keeps
 the water count in Arc 1 and is good at it and hates it. Goes with
 Wei Dong in ch3 because she counts and the count said library.
 Recounts the mattresses in ch5 among the swingers, gets outclassed
-by Mo Li inside ten minutes, and quietly stops counting anything.
+by Mo Li inside ten minutes, and quietly stops counting anything. Goes with the swingers at the end of Arc 3.
 
 ## Kang Rui — ch2, ch3, ch4, ch5, ch6
 23, fourth year, vehicle engineering. The one who can drive. Holds
@@ -84,9 +85,12 @@ lands. Same end as Beatrice, same overridden bond, and hates it.
 ## Rules for these
 - No CJK on the page for any of them; the table in `names.md`
   carries the forms and nothing here repeats them.
-- No given name used by a Survivor except "Shen Bo" once by Mo Li (ch6), and "Zhong Pei" and "Guo Ting" by Mo Li.
-- None of the ten gets an orb description except the Jams that kill
-  them.
+- No given name used by a Survivor except "Shen Bo" once by Mo Li (ch6),
+and "Zhong Pei" and "Guo Ting" by Mo Li (ch10). Both are registered
+exceptions and must be added to names.md before drafting ch10.
+- None of the ten gets an orb description except the Jams that kill them.
+Beatrice and Calico are the exception to the exception: both are Memphis
+and both carry blue, shown once each in ch16 and not dwelt on.
 - A draft chapter may shorten any of them to a single line as long
   as the function survives. The function is the whole character.
 

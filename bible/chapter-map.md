@@ -15,9 +15,10 @@ Word count is 3,000 flat throughout. `sex` and `desc` are words;
 Cheng Yu holds every chapter except four:
 - ch29 — OM (Arc 18, the flashback sequence)
 - ch31 — Lian Hua (Arc 20, Cheng Yu is sealed in a chamber)
-- ch32 — Cheng Yu, dream-state, and Ch32 and ch34 are the only chapters with no orbs.
 - ch33 — Lian Hua (Arc 22)
 - ch34 — STYX (Arc 23, the network layer)
+
+Ch32 is Cheng Yu in dream-state. Ch32 and ch34 are the only chapters with no orbs.
 
 Ch29 is the only POV break before ch31. Nothing earlier may drift.
 
@@ -55,7 +56,7 @@ ch  arc  pov        day   clock  moon      wc    sex   dlg   desc
 29  18   om         seq 1 —      varies   3000   900  1200    900
 30  19   cheng-yu   126   14:30  waning   3000   900  1200    900
 31  20   lian-hua   127   15:10  waning   3000   900  1200    900
-32  21   cheng-yu   127-8 18:00  waning   3000   900  1200    900
+32  21   cheng-yu   127   18:00  waning   3000   900  1200    900
 33  22   lian-hua   128   07:20  waning   3000  1110  1200    690
 34  23   styx       seq 2 —      none     3000   870  1200    930
 35  24   cheng-yu   128   09:40  waning   3000   840  1200    960
@@ -64,6 +65,8 @@ ch  arc  pov        day   clock  moon      wc    sex   dlg   desc
 38  26   cheng-yu   130   07:40  waning   3000   900  1200    900
 39  26   cheng-yu   131   09:00  waning   3000   900  1200    900
 40  27   cheng-yu   132   02:40  waning   3000   270  1200   1530
+ch32 opens day 127 at 18:00 and runs into day 128. Its 18:00 is day
+127, not day 128; ch33 opens day 128 07:20 and is later.
 
 ## Totals
 120,000 wc | 36,230 sex (30.19%) | 48,000 dlg (40.0%) | 35,770 desc
@@ -85,11 +88,10 @@ above waning, not below — see `bible/ledger.md`.
 - Arc26/27  39-40: 900 → 270 down
 
 Every other pair is up or flat. Flat pairs are legal without
-declaration. Arc 24 carries two declared rows (34-35 down, 35-36
-flat) and is the only arc with more than one.
-
-The one decrease inside Arc 24 (34-35) is declared; 35-36 is flat. Arc 24 is the only
-arc carrying more than one break.
+declaration. Arc 24 carries the inbound break 34-35 and the internal flat pair
+35-36. It is the only arc with a break and a flat pair inside it.
+The one decrease inside Arc 24 (34-35) is declared; 35-36 is flat and
+needs no declaration.
 
 ## Sobriety chapters
 10 in the book: 3, 11, 15, 16, 20, 24, 29, 32, 36, 38. Prose goes

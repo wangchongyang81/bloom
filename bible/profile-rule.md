@@ -41,9 +41,7 @@ Assign as follows, permanently:
   Lian Hua's other hand. The two never move together.
 - Yi Ran's mole is the LEFT eye. Under. The Arc 15 withhold fires on
   the mole touch and will not fire if the mark drifts.
-- Cheng Yu is male. The profile line "Name: Cheng Yu, gender:
-  female" describes the author and not the character. Do not apply
-  it to either.
+- Cheng Yu is male.
 
 ## Known repeated mashup lines
 

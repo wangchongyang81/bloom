@@ -13,8 +13,9 @@ R2 CAST LOCK: Mo Li dies in Arc 6. Final cast is four from Arc 7 on:
    not cast.
 R3 GEOGRAPHY: University city is NINGBO. Chain locked: Ningbo campus
    -> Ningbo city -> Ningbo port -> The Bund -> Shanghai.
-R4 ARC 13: single chapter. Helideck escape, Alice pilots, heliport
-   landing near Shanghai. No other material.
+R4 ARC 13: single chapter. Cargo-hold release and the two infections
+(Ah Rou, then Ah Feng), helideck escape, Alice pilots, heliport
+landing near Shanghai. Nothing else.
 R5 FREQUENCY: 528 Hz carrier, amplitude-modulated at 40 Hz (gamma).
    Stated once in Arc 9, never re-explained. The emitter is the only
    delivery device.
@@ -199,7 +200,9 @@ CLOCK ANCHOR
 Every cast file carries, in this order: bio-data, body and face, the
 nude anchor, smell, sounds, posture default, three verbal tells, six
 forbidden tics, relationship stubs. No scene describes a body without
-the anchor open.
+the anchor open. Patches and corrections logs are insertions and do not count against
+the order. A patch sits immediately after the section it patches; a
+corrections log sits immediately after the six forbidden tics.
 
 ## §6 CAST — CHENG YU (POV protagonist) — 1/2
 
@@ -1277,8 +1280,8 @@ without knowing it. Walks into rooms ahead of her brother.
 1. "What's it do?" of anything, before what it is.
 2. Prices a thing aloud — "that's worth nine hundred" — same as the
    Kit's habit, and the two of them price at each other in Arc 11.
-3. Calls Cheng Yu "Big Brain" from first meeting, never his name.
-   Never uses it again after Arc 13.
+3. Calls Cheng Yu "Big Brain" from ch19, never his name. Never uses
+   it again after Arc 13.
 
 ### six forbidden tics
 1. Never asks permission to touch a thing.
@@ -1553,7 +1556,7 @@ Zhong Pei | 钟培 | SL vice-president, the Arc 6 mastermind
 Guo Ting  | 郭霆 | SL president, Mo Li's lover, dies in the coup
 
 ### PLACES / FACTION — canonical | CJK
-Ningbo | 宁波 | Shanghai | 上海 | Yunnan | 云南 | Kun Lun | 昆仑
+Ningbo | 宁波 | Shanghai | 上海 | Yunnan | 云南 | Kun Lun | 昆仑 | Hangzhou | 杭州
 The Bund | 外滩号 | Solaris | 索拉里斯 | OM | 奥姆组织
 
 ### FORBIDDEN STRINGS (any of these fails the chapter)

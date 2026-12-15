@@ -34,7 +34,7 @@ Qiu Lan       | 邱兰     | —                                        | ch38
 Lian Wu       | 莲梧     | —                                        | ch24
 
 
-## Minor cast (all dead by ch22 except Xu Fu, a living host)
+## Minor cast and adjuncts (all dead by ch22 except Xu Fu, a living host)
 canonical | CJK | first use
 Su Min    | 苏敏 | ch2   (the Arc 1 saboteur)
 Wei Dong  | 魏东 | ch3   (Arc 2 mutineer)
@@ -46,6 +46,8 @@ Zhong Pei | 钟培 | ch8   (SL vice-president, Arc 6 mastermind)
 Guo Ting  | 郭霆 | ch8   (SL president, Mo Li's lover)
 Beatrice  | 比阿特丽斯 | ch16
 Calico    | 卡利可 | ch16
+Beatrice and Calico are adjuncts, not minors. They are tabled here for
+the CJK forms only.
 
 ## Places and factions
 Ningbo | 宁波 | Shanghai | 上海 | Yunnan | 云南 | Kun Lun | 昆仑 | Hangzhou | 杭州
@@ -66,8 +68,8 @@ Original (as a name), Omega, SecretOrg, 依兰, 亦燃, Ning.
    "Yi Ran" in full.
 4. "Big Brain" starts at ch19 and dies at ch22. Never returns.
 5. "ge" is Ah Rou to Ah Feng, whole book, no exceptions.
-6. Lian Hua's "sweet" is capped at two per chapter and never in
-   front of her mother.
+6. Lian Hua's "sweet" is capped at two per chapter and never in front
+   of her parents.
 7. No character is named before their first-use column.
 8. OM is "the organisation" in dialogue from ch15 and is not named until ch40.
 9. STYX is a filename string until ch15. In ch14 it is bare
@@ -77,6 +79,8 @@ Original (as a name), Omega, SecretOrg, 依兰, 亦燃, Ning.
 - ch1: Yi Ran is a photograph. Her name is spoken and not
   addressed. Permitted.
 - ch6: Mo Li says "Shen Bo" once, plainly. Permitted.
+- ch10: Mo Li says "Zhong Pei" and "Guo Ting" aloud, once each, in the
+  same scene. Permitted and not repeated.
 - ch21: Caesar says all five Survivor names and Baelor once.
 - ch36: Yi Ran says "Xing" once. Permitted and not repeated.
 
